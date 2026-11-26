@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="/"><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07090c">
+  <title>World Radio — SHIKARDOS AUDIO</title>
+  <meta name="description" content="A globe of world radio stations and 550 single-artist stations: listen in your browser.">
+  <link rel="icon" href="/img/brand-emblem.webp" type="image/webp">
+  <link rel="preconnect" href="https://demotiles.maplibre.org">
+  <link rel="preconnect" href="https://de1.api.radio-browser.info">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="/world-radio.css?v=20260915p">
+  <script src="/vendor/maplibre-gl.js" defer></script>
+  <script src="/vendor/lucide.js" defer></script>
+  <script src="/world-radio.js?v=20260915r" defer></script>
+  <link rel="stylesheet" href="/radio-site-header.css?v=20261030-radio1">
+<link rel="stylesheet" href="/solar-light.css?v=20261031-sun1"><script src="/en/solar-core.js?v=20261031-sun1"></script><script src="/en/solar-light.js?v=20261101-en1"></script><link rel="stylesheet" href="/guide.css?v=20261101-clear2"><link rel="alternate" hreflang="ru" href="https://shikardos.net/world-radio.html"><link rel="alternate" hreflang="en" href="https://shikardos.net/en/world-radio.html"><link rel="alternate" hreflang="x-default" href="https://shikardos.net/world-radio.html"><link rel="canonical" href="https://shikardos.net/en/world-radio.html"><link rel="stylesheet" href="/language-switch.css?v=20261101-en1"></head>
+<body class="world-radio-page">
+<a class="skip-link" href="/en/world-radio.html#world-radio-main">Skip to content</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/en/index.html">Home</a><a href="/dac-compatibility.html" class="nav-download">DAC setup</a><a href="/en/lira.html">Lira</a><a href="/en/equalizers.html">Equalizers</a><a href="/en/orbital.html">ORBITAL</a><a href="/en/presets.html">Presets</a><a href="/en/build.html">Build your SHIKARDOS</a><a href="/en/manual/index.html">User guide</a><a href="/en/download.html" class="nav-download">Download</a><a href="/en/about.html">About us</a><a href="/en/support.html">Support</a><a href="/en/world-radio.html">World Radio</a></nav></div><div class="solar-strip" aria-label="Solar lighting"><div class="solar-strip-inner"><div class="solar-summary"><i class="solar-mark" aria-hidden="true"></i><span data-solar-caption>Sunlight · Arkhipo-Osipovka</span></div><span data-solar-events></span><button type="button" data-solar-now hidden>Now</button><button type="button" data-solar-open aria-haspopup="dialog">Sunlight</button><div class="site-languages" aria-label="Language"><a href="/world-radio.html" hreflang="ru" lang="ru" data-language="ru" aria-label="Русский">RU</a><a href="/en/world-radio.html" hreflang="en" lang="en" data-language="en" aria-label="English" aria-current="true">EN</a></div></div></div></header>
+
+  <main id="world-radio-main" class="world-radio-main">
+    <section class="world-stage" aria-labelledby="world-title">
+      <div id="world-map" class="world-map" role="application" aria-label="Globe of world radio stations"></div>
+      <div class="world-map-shade" aria-hidden="true"></div>
+
+      <div class="world-capture" data-world-capture aria-live="polite">
+        <span class="world-capture-reticle" aria-hidden="true"><i></i></span>
+        <strong data-capture-title>Broadcast radar</strong>
+        <small data-map-count>Loading station points…</small>
+        <span class="world-meter world-meter-flow" data-meter-flow aria-hidden="true" hidden><em>STREAM DATA RATE</em><b>—</b><i>kbps</i></span>
+        <span class="world-meter world-meter-receive" data-meter-receive aria-hidden="true" hidden><em>RECEPTION SPEED</em><b>—</b><i>kbps</i></span>
+      </div>
+
+      <div class="world-heading">
+        <h1 id="world-title">WORLD<br>RADIO</h1>
+        <p>Spin the globe or find a country, city and station.</p>
+        <button class="world-artist-button" type="button" data-artist-stations>Single-artist stations →</button>
+        <button class="world-artist-button" type="button" data-favorite-stations>♥ Favorites</button>
+      </div>
+
+      <form class="world-search" data-world-search role="search">
+        <label class="world-search-field">
+          <span class="sr-only">Search radio stations</span>
+          <i data-lucide="search" aria-hidden="true"></i>
+          <input name="query" type="search" autocomplete="off" placeholder="Country, city or station">
+        </label>
+        <button class="world-icon-button" type="button" data-geolocate title="Where am I?" aria-label="Show my location">
+          <i data-lucide="locate-fixed" aria-hidden="true"></i>
+        </button>
+        <button class="world-icon-button" type="button" data-random-station title="Random station" aria-label="Random station">
+          <i data-lucide="shuffle" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <div class="world-controls" aria-label="Filters">
+        <label><span>Country</span><select data-country-filter><option value="">Worldwide</option></select></label>
+        <label><span>Genre</span><select data-genre-filter><option value="">All genres</option><option value="__artist">Single artist</option><option value="__favorites">Favorites ♥</option><option value="rock">Rock</option><option value="pop">Pop</option><option value="jazz">Jazz</option><option value="classical">Classical</option><option value="blues">Blues</option><option value="electronic">Electronic</option><option value="ambient">Ambient</option><option value="folk">Folk</option><option value="reggae">Reggae</option><option value="hip hop">Hip-hop</option></select></label>
+        <label><span>Format</span><select data-codec-filter><option value="">Any</option><option value="FLAC">FLAC</option><option value="AAC">AAC</option><option value="MP3">MP3</option></select></label>
+        <div class="world-view-switch" role="group" aria-label="View">
+          <button class="is-active" type="button" data-view="globe" aria-pressed="true"><i data-lucide="globe-2" aria-hidden="true"></i><span>Globe</span></button>
+          <button type="button" data-view="list" aria-pressed="false"><i data-lucide="list-music" aria-hidden="true"></i><span>List</span></button>
+        </div>
+      </div>
+
+      <aside class="world-results" data-world-results aria-label="Matching stations">
+        <div class="world-results-heading">
+          <div><span data-result-context>Popular stations</span><strong data-result-count>Loading…</strong></div>
+          <button class="world-icon-button" type="button" data-close-results aria-label="Close list"><i data-lucide="x" aria-hidden="true"></i></button>
+        </div>
+        <div class="world-status" data-world-status role="status">Connecting to the world directory…</div>
+        <ol class="world-station-list" data-station-list></ol>
+      </aside>
+
+      <noscript><p class="world-no-script">The globe requires JavaScript. <a href="/en/index.html">Home</a></p></noscript>
+    </section>
+  </main>
+
+  <div class="world-player" data-world-player hidden>
+    <div class="world-player-station"><span data-player-country>World</span><strong data-player-name>Station</strong><small data-player-meta>Live broadcast</small></div>
+    <button class="world-player-toggle" type="button" data-player-toggle aria-label="Play"><i data-lucide="play" aria-hidden="true"></i></button>
+    <div class="world-player-progress"><span data-player-message>Ready to play</span><div><i></i></div></div>
+    <button class="world-icon-button" type="button" data-player-favorite aria-label="Add to favorites" title="Add to favorites"><i data-lucide="heart" aria-hidden="true"></i></button>
+    <audio data-world-audio preload="none"></audio>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Directory: the open <a href="https://www.radio-browser.info/" rel="noopener">Radio Browser</a>. Broadcasts belong to their radio stations.</span>
+      <nav aria-label="Sections"><a href="/en/index.html">Home</a><a href="/en/download.html">Download the player</a></nav>
+    </div>
+  </footer>
+  <script src="/en/shikardos-site.js?v=20261101-clear2" defer></script>
+<script src="/language-switch.js?v=20261101-en1" defer></script></body>
+</html>

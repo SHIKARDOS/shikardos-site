@@ -1,0 +1,244 @@
+/* SHIKARDOS AUDIO — «Пресеты под наушники». Поверх site.css (21.09.2026). */
+[hidden] { display: none !important; }
+
+.pr-head { position: relative; padding-block: clamp(28px, 5vw, 56px) 8px; isolation: isolate; }
+.pr-head h1 { margin: 0; font-size: clamp(30px, 4.6vw, 48px); letter-spacing: -.02em; }
+.pr-lead { margin: 12px 0 0; max-width: 40em; color: var(--muted); font-size: clamp(16px, 1.6vw, 19px); }
+
+/* Стол лаборатории — второй заход (Юрий, 22.09.2026: первый, светлой карточкой, вышел
+   «слишком сухо» и отнимал место). Теперь это слабый фон за заголовком, справа, без своей
+   высоты: белый фон снят (порог по яркости), картинка не должна бросаться в глаза. */
+.pr-head-bg {
+  position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none;
+}
+.pr-head-bg img {
+  position: absolute; top: 50%; right: -6%; transform: translateY(-50%);
+  width: min(58%, 620px); opacity: .15; filter: saturate(.65);
+}
+@media (max-width: 760px) {
+  .pr-head-bg img { opacity: .09; width: 80%; right: -20%; }
+}
+
+.pr-app { padding-block: 20px 64px; display: grid; gap: 14px; }
+
+/* ---- поиск ---- */
+.pr-search input {
+  width: 100%;
+  height: 56px;
+  padding: 0 18px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--panel);
+  color: var(--text);
+  font: inherit;
+  font-size: 18px;
+}
+.pr-search input::placeholder { color: #6d7982; }
+.pr-search input:focus { outline: 2px solid var(--gold); outline-offset: 2px; border-color: transparent; }
+
+.pr-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.pr-chip {
+  padding: 7px 15px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.pr-chip:hover { color: var(--text); background: rgba(255,255,255,.06); }
+.pr-chip[aria-pressed="true"] { color: #111; background: var(--gold); border-color: var(--gold); font-weight: 700; }
+
+.pr-examples { color: var(--muted); font-size: 14px; display: flex; flex-wrap: wrap; gap: 6px 10px; align-items: center; }
+.pr-examples button {
+  padding: 4px 10px;
+  border-radius: 8px;
+  border: 1px dashed var(--line);
+  background: transparent;
+  color: var(--teal);
+  font: inherit;
+  cursor: pointer;
+}
+.pr-examples button:hover { border-style: solid; background: rgba(0,183,178,.1); }
+
+/* ---- список и карточка ---- */
+.pr-grid { display: grid; grid-template-columns: minmax(260px, 360px) minmax(0, 1fr); gap: 20px; align-items: start; }
+.pr-status { margin: 0 0 8px; color: var(--muted); font-size: 14px; min-height: 1.5em; }
+.pr-list {
+  margin: 0; padding: 0; list-style: none;
+  max-height: 640px; overflow: auto;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--panel);
+  scrollbar-width: thin;
+}
+.pr-item {
+  display: flex; flex-direction: column; gap: 2px; width: 100%;
+  padding: 11px 16px; text-align: left;
+  border: 0; border-bottom: 1px solid var(--line); background: transparent;
+  color: var(--text); font: inherit; cursor: pointer;
+}
+.pr-list li:last-child .pr-item { border-bottom: 0; }
+.pr-item:hover { background: rgba(255,255,255,.05); }
+.pr-item[aria-current="true"] { background: rgba(228,170,27,.13); box-shadow: inset 3px 0 0 var(--gold); }
+.pr-item small { color: var(--muted); font-size: 12px; }
+
+.pr-detail {
+  scroll-margin-top: 76px;
+  padding: clamp(16px, 2.4vw, 26px);
+  border-radius: 18px; border: 1px solid var(--line); background: var(--panel);
+  display: grid; gap: 16px; min-width: 0;
+}
+.pr-detail h2 { margin: 0; font-size: clamp(22px, 2.8vw, 30px); line-height: 1.2; overflow-wrap: anywhere; }
+.pr-meta { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+.pr-variant { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; color: var(--muted); font-size: 14px; min-width: 0; }
+.pr-variant select {
+  min-width: 0; flex: 1 1 220px; text-overflow: ellipsis;
+  max-width: 100%; padding: 8px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; font-size: 15px;
+}
+
+/* Компактнее (Юрий, 22.09.2026: «чересчур большие») — карточки характеров теперь
+   под графиком, вспомогательный выбор, не главный экран. */
+.pr-chars { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.pr-char {
+  display: flex; flex-direction: column; gap: 1px; align-items: flex-start;
+  padding: 7px 9px; border-radius: 9px;
+  border: 1px solid var(--line); background: rgba(255,255,255,.03);
+  color: var(--text); font: inherit; text-align: left; cursor: pointer;
+}
+.pr-char:hover { background: rgba(255,255,255,.08); }
+.pr-char b { font-size: 12px; letter-spacing: .04em; }
+.pr-char span { color: var(--muted); font-size: 11px; }
+.pr-char small { color: var(--muted); font-size: 10px; font-variant-numeric: tabular-nums; }
+.pr-char[aria-pressed="true"] { border-color: var(--gold); background: rgba(228,170,27,.14); }
+.pr-char[aria-pressed="true"] b { color: var(--gold); }
+
+.pr-note { margin: 0; font-size: 16px; }
+.pr-note b { color: var(--gold); letter-spacing: .04em; }
+.pr-added { color: var(--muted); font-size: 14px; }
+
+.pr-graph svg { display: block; width: 100%; height: auto; }
+.pr-graph .gr { stroke: rgba(255,255,255,.08); stroke-width: 1; }
+.pr-graph .gr.zero { stroke: rgba(255,255,255,.28); }
+.pr-graph .tx { fill: #8a969f; font-size: 11px; font-family: inherit; }
+.pr-graph .ln { fill: none; stroke-linejoin: round; stroke-linecap: round; }
+.pr-graph .ln.dim { stroke: var(--gold); stroke-width: 1.2; opacity: .22; }
+.pr-graph .ln.base { stroke: var(--teal); stroke-width: 1.8; opacity: .95; }
+.pr-graph .ln.act { stroke: var(--gold); stroke-width: 3; }
+.pr-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--muted); font-size: 13px; }
+.pr-legend i { display: inline-block; width: 22px; height: 3px; margin-right: 8px; vertical-align: middle; border-radius: 2px; }
+.pr-legend .k-base { background: var(--teal); }
+.pr-legend .k-act { background: var(--gold); }
+
+.pr-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.pr-actions .btn { align-items: flex-start; }
+.pr-how { margin: 0; color: var(--muted); font-size: 15px; }
+.pr-how b { color: var(--text); font-weight: 600; }
+
+/* ---- проба звука ---- */
+.pr-listen { display: grid; gap: 10px; padding: 16px; border-radius: 14px; border: 1px solid rgba(0,183,178,.35); background: rgba(0,183,178,.06); }
+.pr-listen h3 { margin: 0; font-size: 16px; }
+.pr-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.pr-row select {
+  min-width: 0; max-width: 100%; padding: 9px 12px; border-radius: 10px;
+  border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; font-size: 15px;
+}
+.pr-song { font-weight: 600; font-size: 15px; margin-right: 4px; }
+.pr-song-cover {
+  width: 44px; height: 44px; border-radius: 8px; object-fit: cover;
+  border: 1px solid var(--line); flex: none;
+}
+.pr-play {
+  min-width: 96px; padding: 9px 16px; border-radius: 10px;
+  border: 1px solid var(--teal); background: rgba(0,183,178,.14); color: var(--teal);
+  font: inherit; font-weight: 700; cursor: pointer;
+}
+.pr-play:hover { background: rgba(0,183,178,.26); }
+.pr-ab { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.pr-ab button { padding: 9px 14px; border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 14px; cursor: pointer; }
+.pr-ab button[aria-pressed="true"] { background: var(--gold); color: #111; font-weight: 700; }
+.pr-dl-song {
+  display: inline-flex; align-items: baseline; gap: 6px; padding: 9px 16px; border-radius: 10px;
+  border: 1px solid var(--gold); background: rgba(228,170,27,.12); color: var(--gold);
+  font: inherit; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.pr-dl-song:hover { background: rgba(228,170,27,.22); }
+.pr-dl-song small { font-weight: 400; color: var(--muted); font-size: 12px; }
+.pr-seek { flex: 1 1 180px; min-width: 120px; accent-color: var(--teal); }
+.pr-time { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; min-width: 84px; }
+.pr-fine { margin: 0; color: var(--muted); font-size: 13px; }
+
+/* ---- родословная ---- */
+.pr-lineage { display: grid; gap: 8px; color: var(--muted); font-size: 14px; }
+.pr-lineage p { margin: 0; }
+.pr-labels { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+.pr-labels li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; }
+.pr-labels code {
+  align-self: start; padding: 1px 8px; border-radius: 6px; text-align: center;
+  border: 1px solid var(--line); color: var(--muted); font-size: 12px; letter-spacing: .06em;
+}
+.pr-labels li.on code { border-color: var(--gold); color: var(--gold); }
+.pr-labels li.on { color: var(--text); }
+
+@media (max-width: 900px) {
+  .pr-grid { grid-template-columns: 1fr; }
+  .pr-list { max-height: 300px; }
+  .pr-chars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+  .pr-actions .btn { width: 100%; }
+  .pr-labels li { grid-template-columns: 1fr; gap: 2px; }
+}
+
+/* ---- КАРТОЧКА ГРАФИКА: светлая, тёплая — «натуральная кожа / пергамент» (идея Юрия, 22.09.2026) ----
+   Ничего не подгружается: зерно рисует сам браузер (SVG-шум в data-URI). Строчка по краю — как шов на ремне. */
+.pr-graph {
+  position: relative; padding: 16px 16px 10px; border-radius: 14px;
+  background:
+    radial-gradient(130% 100% at 25% 12%, rgba(255,251,238,.95) 0%, rgba(255,251,238,0) 65%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .29  0 0 0 0 .16  0 0 0 .14 0'/></filter><rect width='240' height='240' filter='url(%23n)'/></svg>"),
+    #f5e9cf;
+  border: 1px solid #a67c4e;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 8px 26px rgba(0,0,0,.4);
+}
+.pr-graph::after {
+  content: ""; position: absolute; inset: 6px; border: 1.5px dashed rgba(120,80,40,.55);
+  border-radius: 10px; pointer-events: none;
+}
+.pr-graph .gr { stroke: rgba(110,75,40,.16); }
+.pr-graph .gr.zero { stroke: rgba(90,60,30,.55); }
+.pr-graph .gr.band { stroke: rgba(110,75,40,.4); }
+.pr-graph .tx { fill: #6b5236; }
+.pr-graph .tx.band { fill: #8a6a3f; font-size: 9px; font-weight: 700; letter-spacing: .03em; text-transform: uppercase; }
+.pr-graph .ln.dim { stroke: #9a6a00; opacity: .3; }
+.pr-graph .ln.base { stroke: #0b5f5c; opacity: 1; }
+.pr-graph .ln.act { stroke: #b36200; }
+
+.pr-graph .wm { fill: #6e4b28; opacity: .17; font-weight: 800; font-family: inherit; letter-spacing: -.01em; }
+.pr-graph .wm2 { opacity: .30; font-weight: 700; letter-spacing: .28em; }
+.pr-graph .wm3 { opacity: .6; font-weight: 600; letter-spacing: 0; }
+
+/* Shared site shell; retain the existing catalog, graph and calculations. */
+.presets-page{--teal:#74c8c5}
+.presets-page .pr-app,.presets-page .pr-grid>section{min-width:0}
+.presets-page .pr-head h1{font-weight:400;line-height:1.12}
+.presets-page .pr-head p{line-height:1.65}
+.presets-page .pr-variant{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:44px}
+.presets-page .pr-variant[hidden]{display:grid!important;visibility:hidden}
+.presets-page .pr-variant select{width:100%}
+.presets-page .pr-note{min-height:115px;line-height:1.6}
+.presets-page .pr-how a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.presets-page .pr-actions .btn{min-height:66px;min-width:200px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:5px;padding:12px 18px;border:1px solid var(--gold);border-radius:8px;background:var(--gold);color:#121a20;font:inherit;font-weight:600;cursor:pointer}
+.presets-page .pr-actions .btn small{display:block;font-size:11px;font-weight:400;min-height:32px;line-height:16px}
+.presets-page .pr-fine,.presets-page .pr-lineage{line-height:1.65}
+@media(max-width:560px){.presets-page .pr-note{min-height:190px}.presets-page .pr-search input{font-size:15px;padding-inline:12px}.presets-page .pr-ab{max-width:100%}.presets-page .pr-ab button{font-size:12px;padding:10px}.presets-page .pr-char{min-height:67px}.presets-page .pr-chars{grid-auto-rows:1fr}.presets-page .pr-song{overflow-wrap:anywhere}.presets-page .pr-grid{min-width:0}.presets-page .pr-how{font-size:13px}}
+
+/* The graph is present before choosing a model; no invented default curve. */
+.pr-detail.pr-awaiting > :not(:first-child):not(.pr-chart-block){display:none}
+.pr-awaiting .preset-instrument > :not(.preset-instrument-title):not(.preset-stage){display:none}
+.pr-awaiting .preset-stage canvas,.pr-awaiting .ins-stage-foot,.pr-awaiting [data-preset-model]{display:none!important}
+.pr-awaiting .preset-stage{height:auto;min-height:0;background:none}
+.pr-awaiting .preset-stage .pr-graph{position:relative;inset:auto;display:block;margin:0}
+.pr-awaiting .preset-instrument-title{margin-bottom:14px}
+
+.presets-page .pr-awaiting .pr-variant[hidden]{display:none!important}

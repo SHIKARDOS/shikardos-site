@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090c10"><title>Пресеты под наушники — SHIKARDOS AUDIO</title><link rel="icon" href="img/brand-emblem.webp" type="image/webp"><link rel="stylesheet" href="shikardos-site.css?v=20261029-r4"><link rel="stylesheet" href="finish.css?v=20261029-r4"><link rel="stylesheet" href="presets.css?v=20261030-grid1"><link rel="stylesheet" href="instrument-scenes.css?v=20261029-r4"><script type="module" src="preset-instrument.js?v=20261029-r4"></script><link rel="stylesheet" href="solar-light.css?v=20261031-sun1"><script src="solar-core.js?v=20261031-sun1"></script><script src="solar-light.js?v=20261101-en1"></script><link rel="stylesheet" href="guide.css?v=20261101-clear2"><link rel="alternate" hreflang="ru" href="https://shikardos.net/presets.html"><link rel="alternate" hreflang="en" href="https://shikardos.net/en/presets.html"><link rel="alternate" hreflang="x-default" href="https://shikardos.net/presets.html"><link rel="canonical" href="https://shikardos.net/presets.html"><link rel="stylesheet" href="/language-switch.css?v=20261101-en1"></head><body class="presets-page"><a class="skip-link" href="#main">К содержимому</a><header class="site-header"><div class="header-inner"><a class="brand" href="index.html">SHIKARDOS<small>ЗВУК · ИЗОБРАЖЕНИЕ · ВАША ОРБИТА</small></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button><nav class="site-nav" id="site-nav" aria-label="Главное меню"><a href="index.html">Главная</a><a href="/dac-compatibility.html" class="nav-download">Настройка ЦАП</a><a href="lira.html">Лира</a><a href="equalizers.html">Эквалайзеры</a><a href="orbital.html">ORBITAL</a><a href="presets.html">Пресеты</a><a href="build.html">Собери свой SHIKARDOS</a><a href="manual/index.html">Руководство</a><a href="download.html" class="nav-download">Скачать</a><a href="about.html">О нас</a><a href="support.html">Поддержать</a><a href="world-radio.html">Радио мира</a></nav></div><div class="solar-strip" aria-label="Солнечное освещение"><div class="solar-strip-inner"><div class="solar-summary"><i class="solar-mark" aria-hidden="true"></i><span data-solar-caption>Свет по солнцу · Архипо-Осиповка</span></div><span data-solar-events></span><button type="button" data-solar-now hidden>Сейчас</button><button type="button" data-solar-open aria-haspopup="dialog">Свет по солнцу</button><div class="site-languages" aria-label="Язык"><a href="/presets.html" hreflang="ru" lang="ru" data-language="ru" aria-label="Русский" aria-current="true">RU</a><a href="/en/presets.html" hreflang="en" lang="en" data-language="en" aria-label="English">EN</a></div></div></div></header><main id="main"><div class="guide-portal wrap" data-practical-help><span>В плеере</span><a href="manual/presets.html#presets-hearing">Как применить пресет в плеере →</a><a href="sound.html">Справочник звука →</a></div>
+    <div class="wrap pr-head">
+      <h1>Пресеты под ваши наушники</h1>
+      <p class="pr-lead">Введите модель — получите пять готовых настроек эквалайзера. Скачайте файл и загрузите в плеер. Перед этим можно послушать прямо здесь.</p>
+    </div>
+
+    <div class="wrap pr-app" id="presets-app">
+      <div class="pr-search">
+        <input id="pr-q" type="search" placeholder="Модель наушников, например Sennheiser HD 600" autocomplete="off" spellcheck="false" aria-label="Поиск наушников">
+      </div>
+
+      <div class="pr-chips" id="pr-types" role="group" aria-label="Тип наушников">
+        <button type="button" class="pr-chip" data-type="all" aria-pressed="true">Все</button>
+        <button type="button" class="pr-chip" data-type="in-ear" aria-pressed="false">Внутриканальные</button>
+        <button type="button" class="pr-chip" data-type="over-ear" aria-pressed="false">Накладные и полноразмерные</button>
+        <button type="button" class="pr-chip" data-type="earbud" aria-pressed="false">Earbud</button>
+      </div>
+
+      <div class="pr-examples" id="pr-examples">
+        <span>Например:</span>
+        <button type="button" data-q="Sennheiser HD 600">Sennheiser HD 600</button>
+        <button type="button" data-q="Moondrop Aria">Moondrop Aria</button>
+        <button type="button" data-q="Sony WH-1000XM4">Sony WH-1000XM4</button>
+        <button type="button" data-q="Apple AirPods Pro">Apple AirPods Pro</button>
+        <button type="button" data-q="Sivga Oriole">Sivga Oriole</button>
+      </div>
+
+      <div class="pr-grid">
+        <section aria-label="Результаты поиска">
+          <p class="pr-status" id="pr-status" aria-live="polite"></p>
+          <ul class="pr-list" id="pr-list"></ul>
+        </section>
+
+        <section class="pr-detail pr-awaiting" id="pr-detail" aria-label="График и пресеты наушников">
+          <div>
+            <h2 id="pr-name">Выберите свои наушники</h2>
+            <p class="pr-meta" id="pr-meta">Здесь появятся кривые коррекции и выбранного характера.</p>
+          </div>
+
+          <label class="pr-variant" id="pr-variant-wrap" hidden>
+            <span>Замер</span>
+            <select id="pr-variant"></select>
+          </label>
+
+          <!-- График наверх, выбор характера под него (Юрий, 22.09.2026: «сначала график, потом
+               варианты, кнопки поменьше») — смотрим кривую, ниже маленькими карточками выбираем. -->
+          <div class="pr-chart-block">
+            <section class="preset-instrument preset-light" data-preset-instrument aria-label="Из чего складывается пресет">
+<div class="preset-instrument-title"><span class="eyebrow">ПРЕСЕТ / РАЗОБРАТЬ ПО СЛОЯМ</span><p data-preset-model></p></div><div class="ins-stage preset-stage"><div class="pr-graph" id="pr-graph"><svg viewbox="0 0 760 320" role="img" aria-label="Шкала эквалайзера от 20 Гц до 20 кГц. Выберите наушники, чтобы увидеть кривые пресета."><line class="gr" x1="44.0" x2="44.0" y1="12" y2="274"></line><text class="tx" x="44.0" y="288" text-anchor="middle">20</text><line class="gr" x1="85.3" x2="85.3" y1="12" y2="274"></line><text class="tx" x="85.3" y="288" text-anchor="middle">30</text><line class="gr" x1="137.4" x2="137.4" y1="12" y2="274"></line><text class="tx" x="137.4" y="288" text-anchor="middle">50</text><line class="gr" x1="185.3" x2="185.3" y1="12" y2="274"></line><text class="tx" x="185.3" y="288" text-anchor="middle">80</text><line class="gr" x1="208.0" x2="208.0" y1="12" y2="274"></line><text class="tx" x="208.0" y="288" text-anchor="middle">100</text><line class="gr" x1="278.7" x2="278.7" y1="12" y2="274"></line><text class="tx" x="278.7" y="288" text-anchor="middle">200</text><line class="gr" x1="320.0" x2="320.0" y1="12" y2="274"></line><text class="tx" x="320.0" y="288" text-anchor="middle">300</text><line class="gr" x1="372.0" x2="372.0" y1="12" y2="274"></line><text class="tx" x="372.0" y="288" text-anchor="middle">500</text><line class="gr" x1="420.0" x2="420.0" y1="12" y2="274"></line><text class="tx" x="420.0" y="288" text-anchor="middle">800</text><line class="gr" x1="442.7" x2="442.7" y1="12" y2="274"></line><text class="tx" x="442.7" y="288" text-anchor="middle">1k</text><line class="gr" x1="513.3" x2="513.3" y1="12" y2="274"></line><text class="tx" x="513.3" y="288" text-anchor="middle">2k</text><line class="gr" x1="554.7" x2="554.7" y1="12" y2="274"></line><text class="tx" x="554.7" y="288" text-anchor="middle">3k</text><line class="gr" x1="606.7" x2="606.7" y1="12" y2="274"></line><text class="tx" x="606.7" y="288" text-anchor="middle">5k</text><line class="gr" x1="654.6" x2="654.6" y1="12" y2="274"></line><text class="tx" x="654.6" y="288" text-anchor="middle">8k</text><line class="gr" x1="677.4" x2="677.4" y1="12" y2="274"></line><text class="tx" x="677.4" y="288" text-anchor="middle">10k</text><line class="gr" x1="718.7" x2="718.7" y1="12" y2="274"></line><text class="tx" x="718.7" y="288" text-anchor="middle">15k</text><line class="gr" x1="748.0" x2="748.0" y1="12" y2="274"></line><text class="tx" x="748.0" y="288" text-anchor="middle">20k</text><line class="gr" x1="44" x2="748" y1="274.0" y2="274.0"></line><text class="tx" x="38" y="278.0" text-anchor="end">−6</text><line class="gr" x1="44" x2="748" y1="252.2" y2="252.2"></line><text class="tx" x="38" y="256.2" text-anchor="end">−5</text><line class="gr" x1="44" x2="748" y1="230.3" y2="230.3"></line><text class="tx" x="38" y="234.3" text-anchor="end">−4</text><line class="gr" x1="44" x2="748" y1="208.5" y2="208.5"></line><text class="tx" x="38" y="212.5" text-anchor="end">−3</text><line class="gr" x1="44" x2="748" y1="186.7" y2="186.7"></line><text class="tx" x="38" y="190.7" text-anchor="end">−2</text><line class="gr" x1="44" x2="748" y1="164.8" y2="164.8"></line><text class="tx" x="38" y="168.8" text-anchor="end">−1</text><line class="gr zero" x1="44" x2="748" y1="143.0" y2="143.0"></line><text class="tx" x="38" y="147.0" text-anchor="end">0</text><line class="gr" x1="44" x2="748" y1="121.2" y2="121.2"></line><text class="tx" x="38" y="125.2" text-anchor="end">+1</text><line class="gr" x1="44" x2="748" y1="99.3" y2="99.3"></line><text class="tx" x="38" y="103.3" text-anchor="end">+2</text><line class="gr" x1="44" x2="748" y1="77.5" y2="77.5"></line><text class="tx" x="38" y="81.5" text-anchor="end">+3</text><line class="gr" x1="44" x2="748" y1="55.7" y2="55.7"></line><text class="tx" x="38" y="59.7" text-anchor="end">+4</text><line class="gr" x1="44" x2="748" y1="33.8" y2="33.8"></line><text class="tx" x="38" y="37.8" text-anchor="end">+5</text><line class="gr" x1="44" x2="748" y1="12.0" y2="12.0"></line><text class="tx" x="38" y="16.0" text-anchor="end">+6</text><text class="tx band" x="100.0" y="314" text-anchor="middle">Саб-бас</text><line class="gr band" x1="156.0" x2="156.0" y1="294" y2="304"></line><text class="tx band" x="228.7" y="314" text-anchor="middle">Бас</text><line class="gr band" x1="301.4" x2="301.4" y1="294" y2="304"></line><text class="tx band" x="336.7" y="314" text-anchor="middle">Низ середины</text><line class="gr band" x1="372.0" x2="372.0" y1="294" y2="304"></line><text class="tx band" x="442.7" y="314" text-anchor="middle">Середина</text><line class="gr band" x1="513.3" x2="513.3" y1="294" y2="304"></line><text class="tx band" x="569.3" y="314" text-anchor="middle">Присутствие</text><line class="gr band" x1="625.3" x2="625.3" y1="294" y2="304"></line><text class="tx band" x="686.6" y="314" text-anchor="middle">Воздух</text><image href="img/phoenix-mark.webp" x="60" y="114" width="194" height="150" opacity=".2"></image><text class="wm" x="266" y="226" font-size="50">shikardos.net</text><text class="wm wm2" x="268" y="252" font-size="13">SHIKARDOS AUDIO</text><defs><clippath id="seal"><circle cx="715" cy="45" r="27"></circle></clippath></defs><circle cx="715" cy="45" r="29" fill="none" stroke="rgba(110,75,40,.45)" stroke-width="1.5"></circle><image href="img/brand-emblem.webp" x="688" y="18" width="54" height="54" clip-path="url(#seal)" opacity=".9"></image><text class="tx" x="46" y="22">дБ</text></svg></div><canvas aria-label="Три слоя пресета. Тяните кривую, чтобы измерить частоту; пустое поле — повернуть. Стрелки меняют частоту."></canvas><span class="ins-stage-foot">ПОПРАВКА + ХАРАКТЕР = ИТОГ</span></div>
+<div class="pr-legend">
+              <span><i class="k-base"></i>коррекция автора</span>
+              <span><i class="k-act"></i>с выбранным характером</span>
+              <span>График показывает, что делает эквалайзер, а не АЧХ самих наушников.</span>
+            </div><div class="pr-chars" id="pr-chars" role="group" aria-label="Характер звука"></div><div class="preset-layer-tabs" role="group" aria-label="Выберите слой"><button type="button" data-preset-layer="0" aria-pressed="false">01 · Поправка</button><button type="button" data-preset-layer="1" aria-pressed="false">02 · Характер</button><button type="button" data-preset-layer="2" aria-pressed="true">03 · Итог</button></div>
+<p class="preset-explanation" data-preset-explanation></p><div class="ins-tools"><button type="button" data-preset-inspect aria-pressed="false">Рассмотреть слой</button><button type="button" data-preset-front>Исходный ракурс</button><button type="button" data-preset-render>Разобрать по слоям</button></div>
+<label class="ins-slider">Раскрытие слоёв <output data-preset-spread-value>85%</output><input type="range" min="0" max="100" value="85" data-preset-spread aria-label="Раскрытие слоёв пресета"></label>
+<label class="ins-slider">Частота под щупом <output data-preset-frequency-value>632 Гц</output><input type="range" min="0" max="1000" value="500" data-preset-frequency aria-label="Частота измерения пресета"></label>
+<div class="preset-probe"><div><span>Поправка</span><b data-preset-base>—</b></div><div><span>Характер</span><b data-preset-character>—</b></div><div><span>Предусиление</span><b data-preset-preamp>—</b></div><div><span>Итог</span><b data-preset-total>—</b></div></div><label class="preset-preamp"><input type="checkbox" data-preset-preamp-toggle><span data-preset-preamp-label>Учесть предусиление</span></label><p class="preset-view-note" data-preset-view-note></p><p class="preset-visual-note">Щуп и слои объясняют расчёт. Прослушивание и скачиваемый пресет используют выбранный характер и своё предусиление независимо от вида графика.</p>
+</section>
+            
+          </div>
+
+          
+          <p class="pr-note" id="pr-note"></p>
+
+          <!-- Плеер сразу под выбором характера (Юрий, 22.09.2026: «одна логика — зачем бегать
+               по экрану туда-сюда») — выбрали характер и тут же слушаете. -->
+          <div class="pr-listen">
+            <h3>Послушать на странице</h3>
+            <div class="pr-row pr-row-song">
+              <img class="pr-song-cover" src="img/kod-cover.webp?v=2" width="44" height="44" alt="">
+              <span class="pr-song" id="pr-song-name"></span>
+              <button type="button" class="pr-play" id="pr-play" aria-pressed="false">Играть</button>
+              <span class="pr-ab" id="pr-ab" role="group" aria-label="Кривая">
+                <button type="button" data-ab="off" aria-pressed="false">Без кривой</button>
+                <button type="button" data-ab="on" aria-pressed="true">С кривой</button>
+              </span>
+              <a class="pr-dl-song" href="pesni/kod-bez-oshibok.flac" download>Скачать песню<small>FLAC, 28 МБ</small></a>
+            </div>
+            <div class="pr-row">
+              <input type="range" class="pr-seek" id="pr-seek" min="0" max="1000" value="0" aria-label="Место в песне">
+              <span class="pr-time" id="pr-time">0:00 / 0:00</span>
+            </div>
+            <p class="pr-fine">Песня Юрия «Shikardos» и Элиара. Одна и та же запись для всех проб — так характеры проще сравнивать. Проба идёт через браузер, а в плеере эта кривая играет через движок SHIKARDOS.</p>
+          </div>
+
+          <div class="pr-actions">
+            <button type="button" class="btn btn-main" id="pr-download">Скачать .txt<small id="pr-dl-note"></small></button>
+          </div>
+          <p class="pr-how"><b>В плеере:</b> экран эквалайзера → <b>PRESETS</b> → <b>Импорт AutoEq</b> → выберите скачанный файл. Кривую можно подправить прямо там. <a href="manual/presets.html#presets-hearing">Подробнее в Manual →</a></p>
+
+          <div class="pr-lineage">
+            <p id="pr-lineage-base"></p>
+            <p>Характер — две-три мягких фильтра поверх основы. Пре-гейн посчитан заново по суммарной кривой, чтобы эквалайзер не давил лимитер.</p>
+            <ul class="pr-labels">
+              <li><code>META</code><span>выведено из замеров по нашему правилу</span></li>
+              <li class="on"><code>STYLE</code><span>наш вкус — так помечены все пять характеров</span></li>
+              <li><code>TUNED</code><span>доведено ушами</span></li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main><footer class="site-footer"><div class="footer-inner"><a class="brand" href="index.html">SHIKARDOS<small>ВАША МУЗЫКА. ВАШ ИНСТРУМЕНТ.</small></a><p>Музыка, радио, видео и фотографии — ваши.<br>Инструменты — SHIKARDOS.</p><div class="footer-links"><a href="licenses.html">Лицензии</a><a href="licenses.html#lp-license-data">Данные сайта</a><a href="archive.html">Архив страниц</a><a href="support.html">Поддержать проект</a></div></div></footer><script src="presets.js?v=20261030-grid1" defer data-root=""></script><script src="shikardos-site.js?v=20261101-clear2" defer></script><script src="/language-switch.js?v=20261101-en1" defer></script></body></html>

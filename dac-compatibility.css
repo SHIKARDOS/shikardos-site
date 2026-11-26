@@ -1,0 +1,54 @@
+
+    .draft-flag{padding:10px 20px;text-align:center;background:#241d13;border-bottom:1px solid #ddc49355;color:#ddc493;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+    .dac-hero{padding-block:72px 76px;background:radial-gradient(ellipse at 78% 8%,#29323a88,transparent 45%),linear-gradient(135deg,#101820,#090c10 70%)}
+    .dac-hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.62fr);align-items:end;gap:50px}
+    .dac-hero h1,.dac-hero h2{max-width:940px;font-size:clamp(42px,6.2vw,82px);font-weight:350;letter-spacing:-.055em;margin:18px 0 24px}
+    .dac-hero .lead{max-width:760px;font-size:clamp(16px,1.65vw,21px);line-height:1.65;color:#c3cbca}
+    .dac-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .dac-stamp{border-left:1px solid #ddc49377;padding:8px 0 8px 22px;color:var(--muted);font-size:12px;line-height:1.8}
+    .dac-stamp strong{display:block;color:var(--gold);font-size:13px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+    .dac-routes{display:grid;grid-template-columns:1fr 1fr;border-block:1px solid var(--line);background:#0d1217}
+    .dac-route{padding:22px clamp(20px,5vw,88px);display:flex;align-items:center;gap:16px;color:#c3ccce;font-size:13px}
+    .dac-route+.dac-route{border-left:1px solid var(--line)}
+    .dac-route b{color:var(--gold);font-size:10px;letter-spacing:.14em;white-space:nowrap}
+    .dac-section{padding-block:82px}
+    .dac-section+.dac-section{border-top:1px solid var(--line)}
+    .dac-heading{display:grid;grid-template-columns:minmax(0,1fr) minmax(230px,.65fr);align-items:end;gap:40px;margin-bottom:34px}
+    .dac-heading h2{font-size:clamp(30px,4.4vw,54px);font-weight:350;letter-spacing:-.045em;margin:10px 0 0}
+    .dac-heading>p{font-size:13px;line-height:1.85;color:var(--muted);margin:0;max-width:500px}
+    .dac-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .dac-card{min-width:0;border:1px solid var(--line);background:linear-gradient(145deg,#141c22,#0d1217);padding:30px;border-radius:3px}
+    .dac-card .eyebrow{display:block;margin-bottom:14px}
+    .dac-card h3{font-size:25px;font-weight:400;margin:0 0 15px;letter-spacing:-.025em}
+    .dac-card p{font-size:13px;line-height:1.8;color:#aeb9bb;margin-bottom:16px}
+    .dac-card ul{padding-left:18px;margin:18px 0 0;color:#c8d0cf;font-size:12px;line-height:1.9}
+    .dac-card li+li{margin-top:5px}
+    .dac-note{border-left:2px solid var(--gold);padding:17px 20px;margin-top:18px;background:#141a1e;color:#b9c2c1;font-size:12px;line-height:1.8}
+    .dac-note strong{color:#e7d7b7;font-weight:600}
+    .dac-work{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-block:1px solid var(--line)}
+    .dac-step{padding:23px 20px 22px 0;min-width:0}
+    .dac-step+.dac-step{padding-left:20px;border-left:1px solid var(--line)}
+    .dac-step .number{display:block;color:var(--gold);font-size:12px;letter-spacing:.16em;margin-bottom:17px}
+    .dac-step h3{font-size:18px;font-weight:450;margin:0 0 11px}
+    .dac-step p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}
+    .dac-price{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,.7fr);gap:40px;align-items:center;padding:28px;border:1px solid #ddc49355;background:linear-gradient(120deg,#1a1c1c,#10161b)}
+    .dac-price h3{font-size:25px;font-weight:400;margin:0 0 12px}
+    .dac-price p{font-size:13px;line-height:1.8;color:#bac3c2;margin:0}
+    .dac-price aside{border-left:1px solid #ddc49377;padding-left:22px;color:#ddc493;font-size:12px;line-height:1.8}
+    .dac-faq{border-top:1px solid var(--line)}
+    .dac-faq details{border-bottom:1px solid var(--line);padding:19px 0}
+    .dac-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;color:#e6eae8;font-size:15px}
+    .dac-faq summary::-webkit-details-marker{display:none}
+    .dac-faq summary:after{content:'+';color:var(--gold);font-size:19px;line-height:1}
+    .dac-faq details[open] summary:after{content:'−'}
+    .dac-faq details p{max-width:850px;margin:13px 0 0;color:var(--muted);font-size:13px;line-height:1.85}
+    .dac-contact{padding-block:76px 90px;background:linear-gradient(135deg,#121a20,#090c10 70%);border-top:1px solid var(--line)}
+    .dac-contact-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:center}
+    .dac-contact h2{max-width:780px;font-size:clamp(31px,4.5vw,55px);font-weight:350;letter-spacing:-.045em;margin:12px 0 15px}
+    .dac-contact p{max-width:730px;color:var(--muted);font-size:13px;line-height:1.8;margin:0}
+    .dac-checklist{margin-top:25px;padding:17px 20px;border:1px solid var(--line);color:#b3bdbc;font-size:12px;line-height:1.8}
+    .dac-checklist strong{display:block;color:#e3e8e6;font-weight:500;margin-bottom:5px}
+    .dac-smallprint{margin-top:14px!important;font-size:10px!important;color:#798587!important}
+    @media(max-width:900px){.dac-hero-grid,.dac-heading,.dac-price{grid-template-columns:1fr}.dac-stamp{max-width:550px}.dac-work{grid-template-columns:1fr 1fr}.dac-step:nth-child(3){padding-left:0;border-left:0;border-top:1px solid var(--line)}.dac-step:nth-child(4){border-top:1px solid var(--line)}.dac-contact-grid{grid-template-columns:1fr;gap:24px}.dac-contact-grid>.dac-actions{margin-top:0}}
+    @media(max-width:600px){.dac-hero{padding-block:48px 48px}.dac-hero-grid{gap:27px}.dac-hero h1,.dac-hero h2{font-size:43px}.dac-hero .lead{font-size:15px}.dac-actions{display:grid;grid-template-columns:1fr}.dac-actions .button{width:100%}.dac-routes{grid-template-columns:1fr}.dac-route{padding:14px 20px}.dac-route+.dac-route{border-left:0;border-top:1px solid var(--line)}.dac-section{padding-block:55px}.dac-heading{gap:18px;margin-bottom:25px}.dac-heading h2{font-size:34px}.dac-two{grid-template-columns:1fr}.dac-card{padding:24px 20px}.dac-work{grid-template-columns:1fr}.dac-step,.dac-step+.dac-step{padding:19px 0;border-left:0;border-top:1px solid var(--line)}.dac-step:first-child{border-top:0}.dac-price{padding:23px 19px;gap:23px}.dac-price aside{padding-left:15px}.dac-faq summary{font-size:14px}.dac-contact{padding-block:55px 65px}.dac-contact h2{font-size:37px}.dac-checklist{padding:14px 15px}}
+  

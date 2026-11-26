@@ -1,0 +1,116 @@
+{
+  "version": "20261030-films2",
+  "note": "Recorded author films; no live assistant. Media loads only after invitation.",
+  "films": [
+    {
+      "id": "conversation",
+      "title": "An evening conversation",
+      "kind": "MUSIC AND MOOD",
+      "description": "On the sound of evening music, small joys and a conversation with no need to hurry. Original video in Russian.",
+      "follow": "build.html",
+      "followLabel": "Build your own SHIKARDOS",
+      "colour": "#9c9df0",
+      "web": "/assets/video/lira-conversation-5413e4e4-site.mp4",
+      "poster": "/assets/lira-conversation-poster.webp",
+      "duration": 321.736009
+    },
+    {
+      "id": "gravity",
+      "title": "GRAVITY. Feel the weight of sound.",
+      "kind": "LIRA EXPLAINS",
+      "description": "Lira explains GRAVITY and the character of low frequencies. After watching, try the controls and inspect the tool's own curve. Original video in Russian.",
+      "follow": "gravity.html#instrument",
+      "followLabel": "Try GRAVITY",
+      "eqView": "gravity",
+      "colour": "#f4a36e",
+      "web": "/assets/video/lira-gravity-8c826d37.mp4",
+      "poster": "/assets/lira-gravity-poster.webp",
+      "duration": 83.568005
+    },
+    {
+      "id": "soul",
+      "title": "For the soul",
+      "kind": "SPEND TIME WITH MUSIC",
+      "description": "Stories, little musical tales and a conversation about memory. An unhurried original scene from Lira for those who would like to stay longer. Original video in Russian.",
+      "follow": "lira.html#lira-arrival",
+      "followLabel": "Get to know Lira",
+      "colour": "#c7a9f3",
+      "web": "/assets/video/lira-soul-b0f8225d.mp4",
+      "poster": "/assets/lira-soul-poster.webp",
+      "duration": 390.373991
+    },
+    {
+      "id": "crystal",
+      "title": "CRYSTAL. Explore the details.",
+      "kind": "LIRA EXPLAINS",
+      "description": "Lira's explanation of CRYSTAL. Afterwards, open the equalizer layers and explore how the tool's response changes. Original video in Russian.",
+      "follow": "crystal.html#instrument",
+      "followLabel": "Try CRYSTAL",
+      "eqView": "crystal",
+      "colour": "#91dfea",
+      "web": "/assets/video/lira-crystal-0bd38abd.mp4",
+      "poster": "/assets/lira-crystal-poster.webp",
+      "duration": 90.882993
+    },
+    {
+      "id": "standup",
+      "title": "Good morning with Lira",
+      "kind": "WITH A SMILE",
+      "description": "An original morning scene: music, breakfast and a little humor. This is how Lira imagines her future conversations with people. Original video in Russian.",
+      "follow": "about.html",
+      "followLabel": "Meet the team",
+      "colour": "#92befa",
+      "web": "/assets/video/lira-standup-66b3597a.mp4",
+      "poster": "/assets/lira-standup-poster.webp",
+      "duration": 272.810998
+    },
+    {
+      "id": "compressor",
+      "title": "Compressor. Loud and quiet.",
+      "kind": "SOUND DYNAMICS",
+      "description": "Lira explains the difference between loud and quiet passages and when it is worth adjusting a compressor with care. Original video in Russian.",
+      "colour": "#efbc8a",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Where to find the settings in the player",
+      "web": "/assets/video/lira-compressor-b44e61dd.mp4",
+      "poster": "/assets/lira-compressor-poster.webp",
+      "duration": 127.408005
+    },
+    {
+      "id": "crossfeed",
+      "title": "Crossfeed. The soundstage in headphones.",
+      "kind": "SOUNDSTAGE",
+      "description": "Lira explains Crossfeed and the connection between the left and right channels when listening on headphones. Original video in Russian.",
+      "colour": "#8edacb",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Where to find the settings in the player",
+      "web": "/assets/video/lira-crossfeed-c0bcc0c5.mp4",
+      "poster": "/assets/lira-crossfeed-poster.webp",
+      "duration": 59.605011
+    },
+    {
+      "id": "width",
+      "title": "WIDTH. Stereo soundstage width.",
+      "kind": "SOUNDSTAGE",
+      "description": "Lira explains the separate WIDTH stereo-width control: from mono to the original stereo and a wider soundstage. Original video in Russian.",
+      "colour": "#a9bbf4",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Where to find the settings in the player",
+      "web": "/assets/video/lira-width-d4b97144.mp4",
+      "poster": "/assets/lira-width-poster.webp",
+      "duration": 50.502993
+    },
+    {
+      "id": "loudness",
+      "title": "LOUD. Music at low volume.",
+      "kind": "LOW-VOLUME LISTENING",
+      "description": "Lira explains LOUD loudness compensation and how we perceive bass and high frequencies during quiet listening. Original video in Russian.",
+      "colour": "#d4bbef",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Where to find the settings in the player",
+      "web": "/assets/video/lira-loudness-c471d18d.mp4",
+      "poster": "/assets/lira-loudness-poster.webp",
+      "duration": 118.12
+    }
+  ]
+}

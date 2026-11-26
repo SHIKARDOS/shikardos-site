@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07090c">
+  <title>Радио мира — SHIKARDOS AUDIO</title>
+  <meta name="description" content="Глобус радиостанций мира и 550 станций одного артиста — слушайте прямо в браузере.">
+  <link rel="icon" href="img/brand-emblem.webp" type="image/webp">
+  <link rel="preconnect" href="https://demotiles.maplibre.org">
+  <link rel="preconnect" href="https://de1.api.radio-browser.info">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="world-radio.css?v=20260915p">
+  <script src="vendor/maplibre-gl.js" defer></script>
+  <script src="vendor/lucide.js" defer></script>
+  <script src="world-radio.js?v=20260915r" defer></script>
+  <link rel="stylesheet" href="radio-site-header.css?v=20261030-radio1">
+<link rel="stylesheet" href="solar-light.css?v=20261031-sun1"><script src="solar-core.js?v=20261031-sun1"></script><script src="solar-light.js?v=20261101-en1"></script><link rel="stylesheet" href="guide.css?v=20261101-clear2"><link rel="alternate" hreflang="ru" href="https://shikardos.net/world-radio.html"><link rel="alternate" hreflang="en" href="https://shikardos.net/en/world-radio.html"><link rel="alternate" hreflang="x-default" href="https://shikardos.net/world-radio.html"><link rel="canonical" href="https://shikardos.net/world-radio.html"><link rel="stylesheet" href="/language-switch.css?v=20261101-en1"></head>
+<body class="world-radio-page">
+<a class="skip-link" href="#world-radio-main">К содержимому</a>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html">SHIKARDOS<small>ЗВУК · ИЗОБРАЖЕНИЕ · ВАША ОРБИТА</small></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button><nav class="site-nav" id="site-nav" aria-label="Главное меню"><a href="index.html">Главная</a><a href="/dac-compatibility.html" class="nav-download">Настройка ЦАП</a><a href="lira.html">Лира</a><a href="equalizers.html">Эквалайзеры</a><a href="orbital.html">ORBITAL</a><a href="presets.html">Пресеты</a><a href="build.html">Собери свой SHIKARDOS</a><a href="manual/index.html">Руководство</a><a href="download.html" class="nav-download">Скачать</a><a href="about.html">О нас</a><a href="support.html">Поддержать</a><a href="world-radio.html">Радио мира</a></nav></div><div class="solar-strip" aria-label="Солнечное освещение"><div class="solar-strip-inner"><div class="solar-summary"><i class="solar-mark" aria-hidden="true"></i><span data-solar-caption>Свет по солнцу · Архипо-Осиповка</span></div><span data-solar-events></span><button type="button" data-solar-now hidden>Сейчас</button><button type="button" data-solar-open aria-haspopup="dialog">Свет по солнцу</button><div class="site-languages" aria-label="Язык"><a href="/world-radio.html" hreflang="ru" lang="ru" data-language="ru" aria-label="Русский" aria-current="true">RU</a><a href="/en/world-radio.html" hreflang="en" lang="en" data-language="en" aria-label="English">EN</a></div></div></div></header>
+
+  <main id="world-radio-main" class="world-radio-main">
+    <section class="world-stage" aria-labelledby="world-title">
+      <div id="world-map" class="world-map" role="application" aria-label="Глобус радиостанций мира"></div>
+      <div class="world-map-shade" aria-hidden="true"></div>
+
+      <div class="world-capture" data-world-capture aria-live="polite">
+        <span class="world-capture-reticle" aria-hidden="true"><i></i></span>
+        <strong data-capture-title>Радар эфира</strong>
+        <small data-map-count>Загружаем точки станций…</small>
+        <span class="world-meter world-meter-flow" data-meter-flow aria-hidden="true" hidden><em>ВЕС ПОТОКА</em><b>—</b><i>кбит/с</i></span>
+        <span class="world-meter world-meter-receive" data-meter-receive aria-hidden="true" hidden><em>СКОРОСТЬ ПРИЁМА</em><b>—</b><i>кбит/с</i></span>
+      </div>
+
+      <div class="world-heading">
+        <h1 id="world-title">РАДИО<br>МИРА</h1>
+        <p>Крутите глобус или найдите страну, город и станцию.</p>
+        <button class="world-artist-button" type="button" data-artist-stations>Станции одного исполнителя →</button>
+        <button class="world-artist-button" type="button" data-favorite-stations>♥ Любимые</button>
+      </div>
+
+      <form class="world-search" data-world-search role="search">
+        <label class="world-search-field">
+          <span class="sr-only">Поиск радиостанции</span>
+          <i data-lucide="search" aria-hidden="true"></i>
+          <input name="query" type="search" autocomplete="off" placeholder="Страна, город или станция">
+        </label>
+        <button class="world-icon-button" type="button" data-geolocate title="Где я" aria-label="Показать моё местоположение">
+          <i data-lucide="locate-fixed" aria-hidden="true"></i>
+        </button>
+        <button class="world-icon-button" type="button" data-random-station title="Случайная станция" aria-label="Случайная станция">
+          <i data-lucide="shuffle" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <div class="world-controls" aria-label="Фильтры">
+        <label><span>Страна</span><select data-country-filter><option value="">Весь мир</option></select></label>
+        <label><span>Жанр</span><select data-genre-filter><option value="">Все жанры</option><option value="__artist">Один исполнитель</option><option value="__favorites">Любимые ♥</option><option value="rock">Рок</option><option value="pop">Поп</option><option value="jazz">Джаз</option><option value="classical">Классика</option><option value="blues">Блюз</option><option value="electronic">Электроника</option><option value="ambient">Ambient</option><option value="folk">Фолк</option><option value="reggae">Регги</option><option value="hip hop">Хип-хоп</option></select></label>
+        <label><span>Формат</span><select data-codec-filter><option value="">Любой</option><option value="FLAC">FLAC</option><option value="AAC">AAC</option><option value="MP3">MP3</option></select></label>
+        <div class="world-view-switch" role="group" aria-label="Вид">
+          <button class="is-active" type="button" data-view="globe" aria-pressed="true"><i data-lucide="globe-2" aria-hidden="true"></i><span>Глобус</span></button>
+          <button type="button" data-view="list" aria-pressed="false"><i data-lucide="list-music" aria-hidden="true"></i><span>Список</span></button>
+        </div>
+      </div>
+
+      <aside class="world-results" data-world-results aria-label="Найденные станции">
+        <div class="world-results-heading">
+          <div><span data-result-context>Популярные станции</span><strong data-result-count>Загрузка…</strong></div>
+          <button class="world-icon-button" type="button" data-close-results aria-label="Закрыть список"><i data-lucide="x" aria-hidden="true"></i></button>
+        </div>
+        <div class="world-status" data-world-status role="status">Подключаем мировой каталог…</div>
+        <ol class="world-station-list" data-station-list></ol>
+      </aside>
+
+      <noscript><p class="world-no-script">Для глобуса нужен JavaScript. <a href="./">На главную</a></p></noscript>
+    </section>
+  </main>
+
+  <div class="world-player" data-world-player hidden>
+    <div class="world-player-station"><span data-player-country>Мир</span><strong data-player-name>Станция</strong><small data-player-meta>Прямой эфир</small></div>
+    <button class="world-player-toggle" type="button" data-player-toggle aria-label="Воспроизвести"><i data-lucide="play" aria-hidden="true"></i></button>
+    <div class="world-player-progress"><span data-player-message>Готово к воспроизведению</span><div><i></i></div></div>
+    <button class="world-icon-button" type="button" data-player-favorite aria-label="В любимые" title="В любимые"><i data-lucide="heart" aria-hidden="true"></i></button>
+    <audio data-world-audio preload="none"></audio>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>Каталог — открытый <a href="https://www.radio-browser.info/" rel="noopener">Radio Browser</a>. Эфиры принадлежат радиостанциям.</span>
+      <nav aria-label="Разделы"><a href="./">Главная</a><a href="download.html">Скачать плеер</a></nav>
+    </div>
+  </footer>
+  <script src="shikardos-site.js?v=20261101-clear2" defer></script>
+<script src="/language-switch.js?v=20261101-en1" defer></script></body>
+</html>

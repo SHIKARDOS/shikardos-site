@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-10-30",
+  "android": {
+    "version": "1.2.6",
+    "build": 922,
+    "url": "https://shikardos.net/downloads/shikardos-audio-android-v1.2.6.apk",
+    "mirrorFolder": "https://cloud.mail.ru/public/PSx7/RVLT4a7AA",
+    "notes": "SHIKARDOS ORBITAL technologies 1.2.6 “Update”. USB DAC: crackling when switching songs has been eliminated — the player’s silent service track no longer reaches the DAC, and the DAC goes idle between songs. “VULAN bit depth” is now in Settings: Highest, Match file, 24-bit or 16-bit. The player no longer closes in the middle of a song with the screen off when another app briefly takes over audio. Radio: the heart on the player screen returns a station to “Mine”; long-press a station’s name for its menu and “About station”, including the live stream data rate; arrange “Mine” in your own order, by touch or remote; “Radio screen” shows the song’s cover without the radar; on a fresh installation, Radar offers “Add radio station”. For your own lists, use “Change link”. “Artists” are sorted alphabetically, with Ё next to Е and a “Russian first” option. Car stereo: a shuffle button. “Music only”: controls stay in place. Android 12+ splash screen: the studio emblem. The player is free. Supporting the project is optional, through Settings.",
+    "sizeBytes": 90228461,
+    "sha256": "bd58ba4a064ead5a70fa6943d470e49ec6c83df66567c49e1e8d498b63f925b0",
+    "notesEn": "SHIKARDOS ORBITAL technologies 1.2.6 “Update”. USB DAC: crackling when switching songs has been eliminated — the player’s silent service track no longer reaches the DAC, and the DAC goes idle between songs. “VULAN bit depth” is now in Settings: Highest, Match file, 24-bit or 16-bit. The player no longer closes in the middle of a song with the screen off when another app briefly takes over audio. Radio: the heart on the player screen returns a station to “Mine”; long-press a station’s name for its menu and “About station”, including the live stream data rate; arrange “Mine” in your own order, by touch or remote; “Radio screen” shows the song’s cover without the radar; on a fresh installation, Radar offers “Add radio station”. For your own lists, use “Change link”. “Artists” are sorted alphabetically, with Ё next to Е and a “Russian first” option. Car stereo: a shuffle button. “Music only”: controls stay in place. Android 12+ splash screen: the studio emblem. The player is free. Supporting the project is optional, through Settings.",
+    "notesSource": "SHIKARDOS ORBITAL technologies 1.2.6 «Обновление». USB-ЦАП: ушёл треск при переключении песен — беззвучная служебная дорожка плеера больше не заходит в ЦАП, а между песнями ЦАП уходит в покой. «Разрядность VULAN» — в Настройках: Наибольшая, По файлу, 24 или 16 бит. Плеер не закрывается посреди песни при погашенном экране, когда звук ненадолго забирало другое приложение. Радио: сердечко на экране плеера возвращает станцию в «Мои»; долгое касание по имени станции — её меню и «О станции» с живым весом потока; «Мои» — в своём порядке, пальцем или пультом; «Экран радио» — обложка песни без радара; на чистом плеере Радар предлагает «Добавить радиостанцию». Свои списки — «Изменить ссылку». «Исполнители» — по алфавиту, «Ё» рядом с «Е», «Сначала русские». Магнитола — клавиша перемешивания. «Только музыка» — управление на месте. Заставка Android 12+ — герб студии. Плеер бесплатный. Поддержать проект — по желанию: Настройки."
+  },
+  "windows": {
+    "build": 227,
+    "version": "1.1.69",
+    "sha256": "c345b20a4a2c3ed0457336710d7860378873e0695b2214d27974151b253d895d",
+    "sizeBytes": 101930452,
+    "url": "https://shikardos.net/downloads/SHIKARDOS_AUDIO_Setup_1.1.69_Beta_x64.exe",
+    "portableUrl": "https://shikardos.net/downloads/SHIKARDOS_AUDIO_Portable_1.1.69_Beta_x64.zip",
+    "portableSizeBytes": 114378437,
+    "portableSha256": "56f28e9b88b248a2e751c93399d2c6c585bd095c579817fa2e83447d48197fb5",
+    "notes": "The library no longer goes empty on startup. When switching songs, bit-perfect output now makes several attempts to acquire the device before falling back to the standard audio path, to accommodate HDMI receivers. Sorting by title now handles quotation marks and numbers correctly, and CUE finds music using the cue sheet’s filename.",
+    "notesEn": "The library no longer goes empty on startup. When switching songs, bit-perfect output now makes several attempts to acquire the device before falling back to the standard audio path, to accommodate HDMI receivers. Sorting by title now handles quotation marks and numbers correctly, and CUE finds music using the cue sheet’s filename.",
+    "notesSource": "Библиотека больше не пустеет при запуске. При смене песни битовый вывод теперь несколько раз пробует взять устройство, прежде чем уйти на обычный тракт, — это для HDMI-ресиверов. Сортировка по названию не спотыкается о кавычки и цифры, CUE находит музыку по имени листа."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "version": "20261030-films2",
+  "note": "Recorded author films; no live assistant. Media loads only after invitation.",
+  "films": [
+    {
+      "id": "conversation",
+      "title": "Вечерний разговор",
+      "kind": "МУЗЫКА И НАСТРОЕНИЕ",
+      "description": "О том, как звучит музыка вечером, о маленьких радостях и разговоре, для которого не нужно спешить.",
+      "follow": "build.html",
+      "followLabel": "Собрать свой SHIKARDOS",
+      "colour": "#9c9df0",
+      "web": "assets/video/lira-conversation-5413e4e4-site.mp4",
+      "poster": "assets/lira-conversation-poster.webp",
+      "duration": 321.736009
+    },
+    {
+      "id": "gravity",
+      "title": "GRAVITY. Почувствовать вес звука.",
+      "kind": "ЛИРА ОБЪЯСНЯЕТ",
+      "description": "Лира рассказывает о GRAVITY и характере низких частот. После рассказа попробуйте управление и посмотрите на собственную кривую инструмента.",
+      "follow": "gravity.html#instrument",
+      "followLabel": "Попробовать GRAVITY",
+      "eqView": "gravity",
+      "colour": "#f4a36e",
+      "web": "assets/video/lira-gravity-8c826d37.mp4",
+      "poster": "assets/lira-gravity-poster.webp",
+      "duration": 83.568005
+    },
+    {
+      "id": "soul",
+      "title": "Для души",
+      "kind": "ПОБЫТЬ С МУЗЫКОЙ",
+      "description": "Истории, маленькие музыкальные сказки и разговор о памяти. Неспешная авторская сценка Лиры — для тех, кто хочет остаться подольше.",
+      "follow": "lira.html#lira-arrival",
+      "followLabel": "К знакомству с Лирой",
+      "colour": "#c7a9f3",
+      "web": "assets/video/lira-soul-b0f8225d.mp4",
+      "poster": "assets/lira-soul-poster.webp",
+      "duration": 390.373991
+    },
+    {
+      "id": "crystal",
+      "title": "CRYSTAL. Рассмотреть детали.",
+      "kind": "ЛИРА ОБЪЯСНЯЕТ",
+      "description": "Рассказ Лиры о CRYSTAL. Затем можно открыть слои эквалайзера и самостоятельно посмотреть, как меняется отклик инструмента.",
+      "follow": "crystal.html#instrument",
+      "followLabel": "Попробовать CRYSTAL",
+      "eqView": "crystal",
+      "colour": "#91dfea",
+      "web": "assets/video/lira-crystal-0bd38abd.mp4",
+      "poster": "assets/lira-crystal-poster.webp",
+      "duration": 90.882993
+    },
+    {
+      "id": "standup",
+      "title": "Доброе утро с Лирой",
+      "kind": "С УЛЫБКОЙ",
+      "description": "Авторская утренняя сценка: музыка, завтрак и немного юмора. Так Лира представляет будущие разговоры с человеком.",
+      "follow": "about.html",
+      "followLabel": "Познакомиться с командой",
+      "colour": "#92befa",
+      "web": "assets/video/lira-standup-66b3597a.mp4",
+      "poster": "assets/lira-standup-poster.webp",
+      "duration": 272.810998
+    },
+    {
+      "id": "compressor",
+      "title": "Компрессор. Громкое и тихое.",
+      "kind": "ДИНАМИКА ЗВУКА",
+      "description": "Лира рассказывает о разнице между громкими и тихими моментами и о том, когда стоит бережно настроить компрессор.",
+      "colour": "#efbc8a",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Где найти настройки в плеере",
+      "web": "assets/video/lira-compressor-b44e61dd.mp4",
+      "poster": "assets/lira-compressor-poster.webp",
+      "duration": 127.408005
+    },
+    {
+      "id": "crossfeed",
+      "title": "Crossfeed. Сцена в наушниках.",
+      "kind": "ПРОСТРАНСТВО ЗВУКА",
+      "description": "Рассказ Лиры о Crossfeed и связи левого и правого каналов при прослушивании в наушниках.",
+      "colour": "#8edacb",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Где найти настройки в плеере",
+      "web": "assets/video/lira-crossfeed-c0bcc0c5.mp4",
+      "poster": "assets/lira-crossfeed-poster.webp",
+      "duration": 59.605011
+    },
+    {
+      "id": "width",
+      "title": "WIDTH. Ширина стереосцены.",
+      "kind": "ПРОСТРАНСТВО ЗВУКА",
+      "description": "Лира объясняет отдельный регулятор стереоширины WIDTH: от моно к исходному стерео и более широкой сцене.",
+      "colour": "#a9bbf4",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Где найти настройки в плеере",
+      "web": "assets/video/lira-width-d4b97144.mp4",
+      "poster": "assets/lira-width-poster.webp",
+      "duration": 50.502993
+    },
+    {
+      "id": "loudness",
+      "title": "LOUD. Музыка на тихой громкости.",
+      "kind": "ТИХОЕ ПРОСЛУШИВАНИЕ",
+      "description": "Рассказ Лиры о тонкомпенсации LOUD и восприятии баса и высоких частот при тихом прослушивании.",
+      "colour": "#d4bbef",
+      "follow": "manual/index.html#studio",
+      "followLabel": "Где найти настройки в плеере",
+      "web": "assets/video/lira-loudness-c471d18d.mp4",
+      "poster": "assets/lira-loudness-poster.webp",
+      "duration": 118.12
+    }
+  ]
+}
