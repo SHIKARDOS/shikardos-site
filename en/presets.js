@@ -252,7 +252,7 @@
     en: {
       loading: 'Loading the database…',
       loadFail: 'Could not load the database. Please refresh the page.',
-      models: function (n) { return n.toLocaleString('en-US') + ' models in the database.'; },
+      models: function (n, v) { return n.toLocaleString('en-US') + ' models and ' + (v || 0).toLocaleString('en-US') + ' ready-made presets.'; },
       found: function (shown, total) {
         return total > shown ? total + ' found, showing the first ' + shown + ' — narrow the name.'
                              : 'Found: ' + total + '.';
@@ -543,7 +543,7 @@
     var r = search(state.groups, state.query, state.type, 60);
     state.shown = r.items;
     renderList(r.items);
-    $('pr-status').textContent = !state.query && state.type === 'all' ? TXT.models(state.groups.length)
+    $('pr-status').textContent = !state.query && state.type === 'all' ? TXT.models(state.groups.length, state.vsego)
       : r.total ? TXT.found(r.items.length, r.total) : TXT.none;
   }
 
@@ -682,6 +682,7 @@
   }
 
   function start(data) {
+    state.vsego = data.models.length;
     state.groups = groupModels(data.models);
     bind();
     runSearch();
