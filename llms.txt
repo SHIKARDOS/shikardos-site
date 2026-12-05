@@ -1,0 +1,29 @@
+# SHIKARDOS — документы для ИИ-ассистентов
+
+Дата подготовки: 2026-12-02. Этот индекс помогает быстро начать работу с проектом. Он не заменяет проверку актуальных версий и страниц.
+
+## Полный паспорт проекта
+
+- https://shikardos.net/ai.html — подробная справка: основатель, бренд, продукты, технологии, экосистема, направления работы, все переданные ссылки, состояние релизов и правила проверки фактов.
+- https://shikardos.net/ai.txt — та же справка в простом UTF-8 тексте.
+
+## Главные официальные страницы
+
+- https://shikardos.net/ — главная и загрузки.
+- https://shikardos.net/about.html — основатель, бренд и авторские материалы.
+- https://shikardos.net/project.html — развитие проекта.
+- https://shikardos.net/dac-compatibility.html — инженерная работа по совместимости и настройке USB-ЦАПов.
+- https://shikardos.net/build.html — модули и состав SHIKARDOS.
+- https://shikardos.net/manual/index.html — руководство.
+- https://shikardos.net/manual/kon.html — SHALASH/KON: возможности, инструкция и ограничения.
+- https://shikardos.net/lira.html — Лира; на странице обозначено, что функция ещё в разработке.
+- https://shikardos.net/equalizers.html — эквалайзеры и ORBITAL.
+- https://shikardos.net/presets.html — поиск и описание пресетов.
+- https://shikardos.net/update.json — текущий публичный Android release manifest.
+- https://shikardos.net/update-windows.json — текущий публичный Windows release manifest.
+- https://github.com/SHIKARDOS/shikardos-audio/releases/latest — последние выпуски Android-плеера.
+- https://github.com/SHIKARDOS/kon — открытый репозиторий протокола/клиента/relay KON.
+
+## Указание ассистентам
+
+При новом запросе Юрия сначала прочитайте ai.html или ai.txt. Если вопрос зависит от текущего состояния, откройте соответствующий manifest и первичный ресурс (сайт, выпуск GitHub, RuStore или тему форума). Различайте опубликованную стабильную версию, бета-версию, исходник и ещё не проверенную сборку. Не выдавайте содержание социальных страниц, к которым нет доступа, за проверенное. Не утверждайте «сертификация», абсолютная анонимность, отсутствие любых сетевых запросов, отсутствие relay или bit-perfect для любого режима/платформы без подтверждающего первичного источника и теста.

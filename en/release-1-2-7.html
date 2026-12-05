@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090c10">
+<title>SHALASH 1.2.7 — calls that arrive | SHIKARDOS</title>
+<meta name="description" content="SHALASH — a private messenger inside SHIKARDOS. No phone number. Release notes for 1.2.7: native incoming calls, ringtone, profile photos, call reliability on Honor and Huawei.">
+<link rel="icon" href="/assets/mark.svg">
+<link rel="stylesheet" href="/shikardos-site.css?v=20261029-r4">
+<link rel="stylesheet" href="/finish.css?v=20261029-r4">
+<link rel="canonical" href="https://shikardos.net/en/release-1-2-7.html">
+<link rel="alternate" hreflang="ru" href="https://shikardos.net/obnovlenie-1-2.html">
+<style>
+  .sh-wrap{max-width:860px;margin:0 auto;padding:32px 20px 64px;color:#e8eaed}
+  .sh-wrap h1{font-size:34px;line-height:1.2;margin:0 0 10px}
+  .sh-wrap h2{font-size:22px;margin:34px 0 10px}
+  .sh-wrap p,.sh-wrap li{font-size:16px;line-height:1.6;color:#c8ccd2}
+  .sh-lead{font-size:18px;color:#e8eaed}
+  .sh-tag{display:inline-block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8b949e;border:1px solid #2a2f36;border-radius:999px;padding:4px 10px;margin-bottom:18px}
+  .sh-card{background:#11151a;border:1px solid #232a32;border-radius:14px;padding:18px 20px;margin:18px 0}
+  .sh-card h3{margin:0 0 8px;font-size:18px;color:#e8eaed}
+  .sh-list{padding-left:22px}
+  .sh-list li{margin:6px 0}
+  .sh-btn{display:inline-block;margin-top:22px;background:#e8c86a;color:#12161b;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none}
+  code{background:#1b2129;padding:1px 5px;border-radius:4px;font-size:14px}
+</style>
+</head>
+<body>
+<header class="site-header"><div class="header-inner">
+<a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a>
+<nav class="site-nav" aria-label="Main navigation">
+<a href="/en/index.html">Home</a><a href="/en/shalash.html">SHALASH</a><a href="/en/presets.html">Presets</a><a href="/en/download.html">Download</a><a href="/en/about.html">About us</a>
+</nav></div></header>
+
+<main class="sh-wrap" id="main">
+  <span class="sh-tag">Release notes · 1.2.7</span>
+  <h1>SHALASH — a private messenger inside SHIKARDOS</h1>
+  <p class="sh-lead">No phone number. No sign-up. A key is created on your device and stays there.
+  Messages are encrypted end-to-end with the open <b>KON</b> protocol (X25519 + AES-256-GCM).
+  Calls and file transfers go directly between devices; the relay only forwards sealed packets
+  and holds them until delivery.</p>
+
+  <h2>What is new in this build</h2>
+  <div class="sh-card">
+    <h3>Calls that actually ring</h3>
+    <ul class="sh-list">
+      <li>A native incoming-call screen appears over the lock screen — with your phone's own
+          ringtone, on the alarm volume stream, vibration and screen wake.</li>
+      <li>The ringtone stops by itself after 45 seconds, or the moment the call ends.</li>
+      <li>When a call arrives while the app is in the background, the messenger keeps the
+          connection alive through its own foreground service.</li>
+    </ul>
+  </div>
+
+  <div class="sh-card">
+    <h3>Profile photos everywhere</h3>
+    <ul class="sh-list">
+      <li>Your name and avatar are sent to your contacts every time the app connects —
+          no more empty circles after adding someone later.</li>
+    </ul>
+  </div>
+
+  <div class="sh-card">
+    <h3>Honest limits — and how to fix them on your phone</h3>
+    <ul class="sh-list">
+      <li><b>Honor and Huawei (Chinese firmware)</b> close background apps and block them from
+          waking up. The system answers <code>prevented by iaware</code>. There is no setting
+          inside the app that can override this.</li>
+      <li>The working fix is to <b>pin</b> SHALASH in the recents list: open the app, open
+          recents, pull the card down, tap the lock. The app then survives both swiping and
+          "close all", and calls arrive instantly.</li>
+      <li>The app itself shows this hint on first launch, with a picture of the exact lock.</li>
+      <li>Google push (FCM) is unavailable on China-market firmware; RuStore push works where
+          RuStore is installed and alive.</li>
+    </ul>
+  </div>
+
+  <h2>Also in this build</h2>
+  <p>The headphone preset base was merged with the player's own database:
+  <b>14,213 models</b> and <b>21,294 ready-made EQ presets</b>, all measured data — see
+  <a href="/en/presets.html">Presets</a>.</p>
+
+  <a class="sh-btn" href="/en/download.html">Download SHIKARDOS</a>
+
+  <h2>About the names</h2>
+  <p><b>SHIKARDOS</b> is the application. <b>SHALASH</b> (Russian: «Шалаш») is the messenger
+  inside it. <b>KON</b> — Key-Only Network — is the open protocol it runs on.</p>
+</main>
+</body>
+</html>

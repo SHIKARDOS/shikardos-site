@@ -1,9 +1,11 @@
 (() => {
   document.documentElement.classList.add('js');
   const toggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.site-nav');
+  document.querySelectorAll('.nav-more-toggle').forEach(button=>button.addEventListener('click',()=>{const parent=button.closest('.nav-more'),open=!parent.classList.contains('is-open');parent.classList.toggle('is-open',open);button.setAttribute('aria-expanded',String(open));}));
+  document.addEventListener('click',e=>{if(!e.target.closest('.nav-more'))document.querySelectorAll('.nav-more.is-open').forEach(parent=>{parent.classList.remove('is-open');parent.querySelector('.nav-more-toggle')?.setAttribute('aria-expanded','false');});});
   if(toggle&&nav){
     toggle.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav.classList.toggle('is-open',open);});
-    document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle.setAttribute('aria-expanded','false');nav.classList.remove('is-open');}});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){toggle.setAttribute('aria-expanded','false');nav.classList.remove('is-open');document.querySelectorAll('.nav-more.is-open').forEach(parent=>{parent.classList.remove('is-open');parent.querySelector('.nav-more-toggle')?.setAttribute('aria-expanded','false');});}});
     nav.addEventListener('click',e=>{if(e.target.closest('a')){toggle.setAttribute('aria-expanded','false');nav.classList.remove('is-open');}});
   }
   let current=location.pathname.replace(/\/$/,'/index.html');
@@ -13,7 +15,7 @@
     'sound.html':'equalizers.html','technologies.html':'equalizers.html','gravity.html':'equalizers.html','crystal.html':'equalizers.html','vulan.html':'equalizers.html',
     'manual.html':'manual/index.html','manual-full.html':'manual/index.html','manual-orbital.html':'manual/index.html',
     'manual-tech.html':'manual/index.html','manual-tv.html':'manual/index.html','car-beta.html':'build.html',
-    'team.html':'about.html','poetry.html':'about.html','member.html':'about.html','books.html':'about.html',
+    'shalash.html':'shalash.html','shalash':'shalash.html','team.html':'about.html','poetry.html':'about.html','member.html':'about.html','books.html':'about.html',
     'craft.html':'about.html','creativity.html':'about.html','grain.html':'about.html','music.html':'manual/index.html',
     'radio-engine.html':'about.html','radio-lab.html':'about.html','obnovlenie-1-2.html':'about.html','obnovlenie-1-2-2.html':'about.html'
   };

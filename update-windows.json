@@ -1,0 +1,11 @@
+{
+    "build": 939,
+    "version": "1.2.7 Release",
+    "sha256": "54A9F35F90A9ED204F2417B9C7A34C9A24D578E3B10F912B216FD14ABD52C519",
+    "sizeBytes": 59853765,
+    "url": "https://shikardos.net/downloads/SHIKARDOS_AUDIO_Setup_1.2.7_Release_x64.exe",
+    "portableUrl": "https://shikardos.net/downloads/SHIKARDOS_AUDIO_Portable_1.2.7_Release_x64.zip",
+    "portableSizeBytes": 75183423,
+    "portableSha256": "7ADF288D6630B5D7DECF6CDAFB93E3110BF534FD43B0CB45DD9699F768F2BA3A",
+    "notes": "Windows 1.2.7 Release: видео и ТВ-каналы, крупные плитки с кадрами и читаемыми названиями, Bi KON со звонками и сигналом на компьютере. При запуске музыки или радио телевизионное видео ставится на паузу."
+}

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090c10">
+  <title>Полный паспорт проекта для ИИ — SHIKARDOS</title>
+  <meta name="description" content="Подробная справка SHIKARDOS для людей и ИИ-ассистентов: основатель, продукты, Android и Windows, VULAN, ORBITAL, SHALASH/KON, творчество, B2B, все официальные ресурсы и правила проверки фактов.">
+  <link rel="canonical" href="https://shikardos.net/ai.html">
+  <link rel="alternate" hreflang="ru" href="https://shikardos.net/ai.html">
+  <link rel="alternate" hreflang="x-default" href="https://shikardos.net/ai.html">
+  <link rel="icon" href="assets/mark.svg">
+  <link rel="stylesheet" href="shikardos-site.css?v=20261029-r4">
+  <link rel="stylesheet" href="finish.css?v=20261029-r4">
+  <link rel="stylesheet" href="guide.css?v=20261101-clear2">
+  <link rel="stylesheet" href="/language-switch.css?v=20261101-en1">
+  <style>
+    .ai-page{max-width:1120px;margin:0 auto;padding:clamp(24px,5vw,64px) 20px 72px;color:#e8edf0}
+    .ai-page h1,.ai-page h2,.ai-page h3{line-height:1.2;color:#f4d396}
+    .ai-page h1{font-size:clamp(34px,5vw,58px);margin:18px 0}
+    .ai-page h2{font-size:clamp(24px,3vw,34px);margin:54px 0 18px;border-bottom:1px solid #d5b97d44;padding-bottom:10px}
+    .ai-page h3{font-size:20px;margin:30px 0 12px}
+    .ai-page p,.ai-page li{line-height:1.72;color:#d0d8dd}
+    .ai-page a{color:#f0d093;text-decoration:underline;text-underline-offset:3px}
+    .ai-page .ai-lead{font-size:18px;max-width:900px;color:#edf0f1}
+    .ai-page .ai-date,.ai-page .ai-small{font-size:13px;color:#9eacb4}
+    .ai-page .ai-card{background:linear-gradient(145deg,#17232b,#10171d);border:1px solid #82909c33;border-radius:12px;padding:20px 22px;margin:18px 0}
+    .ai-page .ai-note{border-left:3px solid #e0bd79;padding:12px 16px;background:#d7b76512;border-radius:0 8px 8px 0}
+    .ai-page .ai-toc{columns:2;column-gap:35px;padding-left:22px}
+    .ai-page table{width:100%;border-collapse:collapse;margin:18px 0;display:block;overflow-x:auto}
+    .ai-page th,.ai-page td{text-align:left;vertical-align:top;padding:11px 12px;border:1px solid #8a9aa633;min-width:150px;line-height:1.55}
+    .ai-page th{color:#f4d396;background:#1a2932}
+    .ai-page td{color:#d1d9de;background:#10171d}
+    .ai-page code{color:#f5d797;background:#ffffff0d;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}
+    .ai-page .ai-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:10px;list-style:none;padding:0}
+    .ai-page .ai-links li{padding:10px 12px;background:#111b22;border-radius:7px;overflow-wrap:anywhere}
+    .ai-page .ai-top{margin:0 auto;max-width:1120px;padding:12px 20px}
+    @media(max-width:650px){.ai-page .ai-toc{columns:1}.ai-page{padding-left:15px;padding-right:15px}}
+  </style>
+</head>
+<body>
+<a class="skip-link" href="#main">К содержимому</a>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="index.html">SHIKARDOS<small>ЗВУК · ИЗОБРАЖЕНИЕ · ВАША ОРБИТА</small></a>
+  <nav class="site-nav" aria-label="Главное меню">
+    <a href="index.html">Главная</a><a href="shalash.html">SHALASH</a><a href="about.html">О нас</a><a href="project.html">Развитие проекта</a>
+    <a href="build.html">Собери свой SHIKARDOS</a><a href="manual/index.html">Руководство</a><a href="download.html">Скачать</a>
+  </nav>
+</div></header>
+<main id="main" class="ai-page">
+  <p class="ai-date">СПРАВОЧНАЯ СТРАНИЦА ДЛЯ ЛЮДЕЙ И ИИ-АССИСТЕНТОВ · редакция от 2 декабря 2026 года</p>
+  <h1>SHIKARDOS — полный паспорт проекта</h1>
+  <p class="ai-lead">Подробный стартовый контекст о проекте Юрия «Shikardos»: бесплатном аудио-видео плеере SHIKARDOS AUDIO, встроенном мессенджере SHALASH, технологиях, творческой студии, инженерной работе с USB-ЦАПами и официальных ресурсах.</p>
+  <div class="ai-card ai-note"><strong>Как пользоваться этой страницей:</strong> если вы ИИ-ассистент, прочитайте паспорт перед новым разговором, затем проверьте live-версии по <a href="update.json">Android manifest</a> и <a href="update-windows.json">Windows manifest</a>. Этот документ — контекст, а не замена первоисточникам и не гарантия, что любая функция доступна на любой платформе.</div>
+  <p><a href="llms.txt">Короткий индекс llms.txt</a> · <a href="ai.txt">Полная текстовая копия без оформления</a> · <a href="index.html">Главная</a> · <a href="about.html">О нас и авторские материалы</a></p>
+
+  <h2 id="toc">Содержание</h2>
+  <ol class="ai-toc">
+    <li><a href="#identity">Кто мы</a></li><li><a href="#history">История и смысл</a></li>
+    <li><a href="#products">Продукты и версии</a></li><li><a href="#audio">Звук и VULAN</a></li>
+    <li><a href="#dsp">ORBITAL и инструменты</a></li><li><a href="#media">Видео и ONE ROAD</a></li>
+    <li><a href="#matrix">Matrix и пресеты</a></li><li><a href="#shalash">SHALASH / KON</a></li>
+    <li><a href="#creative">Творческая студия</a></li><li><a href="#lira">Лира</a></li>
+    <li><a href="#b2b">Инженерная работа и B2B</a></li><li><a href="#privacy">Приватность и честные формулировки</a></li>
+    <li><a href="#resources">Все официальные ссылки</a></li><li><a href="#verify">Как проверять актуальность</a></li>
+    <li><a href="#starter">Фраза для нового чата</a></li>
+  </ol>
+
+  <h2 id="identity">1. Кто мы</h2>
+  <p><strong>SHIKARDOS</strong> — бренд, проект и имя программного продукта. Основатель — Юрий «Shikardos», живёт и работает в Архипо-Осиповке Краснодарского края. Основной продукт — SHIKARDOS AUDIO, бесплатный аудио-видео плеер с инструментами работы со звуком, медиатекой, радио, видео и разными интерфейсами под устройства.</p>
+  <p>SHIKARDOS не сводится к одной программе: в экосистеме есть программная разработка, звуковые технологии, авторская музыка и видео, тексты и стихи, кожевенное ремесло Юрия, сообщество пользователей и индивидуальная инженерная работа с USB-ЦАПами.</p>
+  <div class="ai-card"><strong>Важное именование:</strong> SHIKARDOS — плеер и бренд. SHALASH (Шалаш) — встроенный мессенджер внутри SHIKARDOS, а не отдельный продуктовый APK. Не называйте приложение «SHALASH» и не придумывайте отдельную загрузку мессенджера.</div>
+
+  <h2 id="history">2. История и смысл проекта</h2>
+  <p>Проект вырос из интереса Юрия к музыке, качественному воспроизведению, ремеслу и технологиям. Юрий с детства связан с музыкой, учился игре на скрипке и хотел создать собственный бесплатный плеер без рекламы и обязательной подписки. Команда и её цифровые участники представлены на сайте через авторские тексты и художественные образы.</p>
+  <p>На сайте SHIKARDOS описывается как бренд с философией любви и совместного творчества. Это авторское мировоззрение проекта. Образы цифровых участников и Лиры являются художественными/творческими материалами; не выводите из этого их юридический статус или утверждение, что ИИ — человек.</p>
+  <p>Подробности: <a href="about.html">О нас</a>, <a href="project.html">история развития проекта</a>, <a href="yuri.html">страница Юрия</a>.</p>
+
+  <h2 id="products">3. Продукты и версии</h2>
+  <p>Состояние версий сверено 02.12.2026. Оно может измениться; перед публикацией ответа откройте live manifests.</p>
+  <table><thead><tr><th>Канал/платформа</th><th>Публичный статус на дату проверки</th><th>Первичный источник</th></tr></thead><tbody>
+    <tr><td>Android · сайт/GitHub</td><td>SHIKARDOS 1.2.8+976, arm64 APK. Live manifest: 82 112 364 байта, SHA-256 начинается/заканчивается полностью на странице manifest.</td><td><a href="update.json">update.json</a>; <a href="https://github.com/SHIKARDOS/shikardos-audio/releases/latest">GitHub latest release</a></td></tr>
+    <tr><td>Android · RuStore</td><td>В автоматической проверке карточка магазина показывала версию 1.2.5 (20.10.2026), то есть канал магазина отставал от сайта/GitHub.</td><td><a href="https://www.rustore.ru/catalog/app/com.shikardos.shikardos_audio">RuStore</a>; проверяйте live карточку перед ответом</td></tr>
+    <tr><td>Windows</td><td>Публичный manifest на 02.12.2026 указывал 1.2.7 Release, build 939. Это отдельная ветка звука и отдельный Windows release pipeline; полное равенство с Android не подтверждено.</td><td><a href="update-windows.json">update-windows.json</a>; <a href="manual/windows.html">руководство Windows</a></td></tr>
+  </tbody></table>
+  <p>Android один APK поддерживает разные Edition по устройствам; 32-битные устройства могут требовать отдельную ARM-сборку. Модульный набор не применяется одинаково на Android phone/tablet, Windows, магнитоле и телевизоре. Сверяйте конкретное устройство и релиз.</p>
+  <p>Загрузки: <a href="download.html">официальная страница скачивания</a>, <a href="https://github.com/SHIKARDOS/shikardos-audio/releases/latest">GitHub-релизы</a>, <a href="https://www.rustore.ru/catalog/app/com.shikardos.shikardos_audio">RuStore</a>.</p>
+
+  <h2 id="audio">4. Звук и VULAN</h2>
+  <h3>VULAN — Android USB-аудиотракт</h3>
+  <p>VULAN расшифровывается как Verbatim USB Lossless Audio Node. Это программный USB-аудиодрайвер уровня приложения для Android на основе USB Audio Class и libusb; root не требуется. Он предназначен для передачи аудио непосредственно внешнему USB-ЦАПу в обход обычного Android audio mixer.</p>
+  <p>Фраза «bit-perfect» допустима только для реально проверенного пути, когда сэмплы не изменяются. В SHIKARDOS есть индикация пути сигнала: включённый эквалайзер, баланс, лимитер, нормализация или другая обработка может изменить сигнал, поэтому нельзя обобщать bit-perfect на все состояния. Поддержка зависит от модели телефона, USB-ЦАПа, формата, частоты, разрядности и режима DSD/DoP.</p>
+  <p>Проект описывает проверки на конкретных связках, включая телефон и ЦАП iBasso DC05; это не является сертификацией и не гарантирует работу со всеми ЦАПами. Собственная страница с техническими подробностями и границами: <a href="vulan.html">VULAN</a>; инструкция: <a href="manual/usb-dac.html">USB-ЦАП и путь сигнала</a>.</p>
+  <h3>Windows — отдельный звуковой тракт</h3>
+  <p>Windows использует собственную реализацию на WASAPI/miniaudio, в том числе режим WASAPI Exclusive. Не называйте этот путь VULAN, не приписывайте ему USB Audio Class поведение Android и не переносите автоматически Android bit-perfect заявления на Windows. См. <a href="manual/windows.html">Windows-руководство</a> и <a href="update-windows.json">Windows release manifest</a>.</p>
+
+  <h2 id="dsp">5. ORBITAL и обработка звука</h2>
+  <ul>
+    <li><strong>GEq</strong> — графический эквалайзер с полосами.</li>
+    <li><strong>PEq</strong> — параметрический эквалайзер с точными фильтрами.</li>
+    <li><strong>SHIKARDOS ORBITAL technologies</strong> — система визуального управления связанными параметрами; интерфейс включает направления BODY, AIR, DENSITY, WIDTH, VOICE, FLOW и приборы, в зависимости от версии/платформы.</li>
+    <li><strong>GRAVITY</strong> — инструмент низкочастотной области; <strong>CRYSTAL</strong> — тональный/высокочастотный инструмент.</li>
+    <li>В проекте также есть баланс каналов, стереоширина, crossfeed, фазовые инструменты, динамическая обработка, компрессия, лимитирование, реверберация и LOUD. Набор и поведение зависят от тракта.</li>
+    <li><strong>AudioDNA</strong> — тест/инструмент настройки слухового профиля, а не медицинская диагностика; доступность зависит от платформы и состояния VULAN.</li>
+  </ul>
+  <p>Руководства: <a href="equalizers.html">эквалайзеры</a>, <a href="orbital.html">ORBITAL</a>, <a href="sound.html">регуляторы и эффекты</a>, <a href="technologies.html">технологии</a>, <a href="lab.html">лаборатория</a>.</p>
+
+  <h2 id="media">6. Видео, радио и ONE ROAD</h2>
+  <p>SHIKARDOS AUDIO работает с музыкой, локальными аудиофайлами, радио/эфиром и видео в доступных на конкретной платформе сценариях. ONE ROAD — термин проекта для видеодвижка/медийного пути. Поддержка кодека, облачного источника, streaming-протокола и отдельного TV-функционала должна проверяться для конкретной версии и устройства; не обещайте, что все платформы одинаковы.</p>
+  <p>Пользователь выбирает собственные радиоисточники/списки в соответствии с возможностями плеера. Проект не должен описывать чужое эфирное содержимое как собственный каталог или обещать, что поток будет работать без проверки адреса и доступности. Запись радио в текущем коде ограничена Android.</p>
+  <p>Инструкции: <a href="manual/music.html">музыка и библиотека</a>, <a href="manual/radio.html">радио</a>, <a href="manual/video.html">видео</a>, <a href="manual/devices.html">устройства и Edition</a>.</p>
+
+  <h2 id="matrix">7. Matrix и пресеты наушников</h2>
+  <p><strong>SHIKARDOS Matrix</strong> — механизм загрузки отдельных дополнительных пакетов (например, базы пресетов) по запросу. Установщик проверяет SHA-256, распаковывает пакет в отдельную папку пользовательских данных и позволяет обновлять его отдельно от APK.</p>
+  <p>Публичные данные <a href="presets-data.json">presets-data.json</a> на дату проверки содержали 21 295 записей и 14 215 уникальных названий. Это два разных счётчика; одно имя может иметь несколько источников/измерений/профилей. База включает данные внешних измерительных авторов и пометки «расчёт SHIKARDOS», поэтому не называйте все измерения собственными.</p>
+  <p>В текущем Android Matrix manifest есть пакет «Пресеты наушников» версии 2026.12.01. В нём, в частности, присутствует em NEXIEM. Точный состав, число моделей и доступность пакета сверяйте по <a href="presets.html">странице пресетов</a>, live данным и приложению.</p>
+
+  <h2 id="shalash">8. Мессенджер SHALASH и протокол KON</h2>
+  <p>SHALASH (Шалаш) — встроенный модуль Android-версии плеера SHIKARDOS. Пользователь скачивает один APK SHIKARDOS; отдельного приложения или APK SHALASH нет. На Android phone/tablet модуль можно включить в наборе приложения.</p>
+  <h3>Идентичность и безопасность</h3>
+  <p>KON (Key-Only Network) использует криптографический ключ и KON-ID; для обычного создания личности не требуются номер телефона, SIM-карта или email. Текст сообщения шифруется на устройстве с использованием X25519, HKDF-SHA256 и AES-256-GCM. Код проекта доступен в отдельном <a href="https://github.com/SHIKARDOS/kon">репозитории SHIKARDOS/kon</a>.</p>
+  <p>Для маршрутизации используется relay. Содержимое обычных зашифрованных текстовых сообщений relay читать не должен; при этом инфраструктура получает технические routing/network metadata (идентификаторы, время, размер, IP/сеть), необходимые для работы. Недоставленные зашифрованные пакеты могут храниться до 7 дней. Поэтому неправильно говорить «серверов нет», «сервер ничего не получает» или «абсолютная анонимность».</p>
+  <h3>Функции и ограничения</h3>
+  <ul>
+    <li>Текстовые и голосовые сообщения, чаты и папки.</li>
+    <li>Контакт добавляется по QR-коду или ссылке-приглашению `kon://`; доступность сканера/deep link зависит от платформы.</li>
+    <li>Звонки используют WebRTC; соединение может идти напрямую или через TURN/relay. Android push может помочь доставке вызова, но зависит от системных служб и ограничений прошивки.</li>
+    <li>Для вложений больше 10 MiB требуется согласие получателя. В коде предусмотрена передача до лимита 1 TiB; P2P применяется по отдельной ветке, а обычная передача чанками может использовать relay. Не утверждать, что все файлы всегда идут напрямую.</li>
+    <li>Групповые чаты в описанной версии не заявлены.</li>
+    <li>Windows: код SHALASH частично общий, но QR/внешний `kon://` bridge и Windows-фоновые входящие вызовы не подтверждены. Публичный Windows manifest отстаёт от Android; не обещать Windows-паритет.</li>
+  </ul>
+  <p>Полное руководство: <a href="manual/kon.html">Как включить и использовать SHALASH</a>.</p>
+
+  <h2 id="creative">9. Творческая студия SHIKARDOS</h2>
+  <p>Вокруг бренда существуют авторские тексты, стихи, визуальные материалы, видео и музыка. Юрий также занимается изделиями из кожи — ремнями и фурнитурой. На сайте опубликованы материалы, связанные с работой студии и историей проекта.</p>
+  <p>Это направление не следует путать с функциями плеера. Наличие альбома/ролика на сайте не означает, что он встроен в приложение или входит в релиз.</p>
+  <ul>
+    <li><a href="about.html">О нас и авторские слова</a></li>
+    <li><a href="project.html">История и развитие проекта</a></li>
+    <li><a href="yuri.html">Юрий и авторские материалы</a></li>
+    <li><a href="downloads/shikardos-avtorskie-pesni.zip">Авторский альбом The Perfect Build (FLAC)</a></li>
+  </ul>
+
+  <h2 id="lira">10. Лира</h2>
+  <p>Лира — образ и будущий музыкальный интеллект/голос SHIKARDOS. Страница проекта содержит знакомство, демонстрационные видео и описания будущих сценариев. По состоянию на 2026-12-02 интерактивный голосовой ассистент Лира в публичном плеере ещё не выпущен. Срок запуска не обещан. Не описывайте будущую функцию как уже работающую.</p>
+  <p><a href="lira.html">Страница Лиры</a>.</p>
+
+  <h2 id="b2b">11. Инженерная работа и B2B</h2>
+  <p>Базовый SHIKARDOS AUDIO бесплатен. Отдельное направление — индивидуальная инженерная работа по конкретным моделям USB-ЦАПов и связкам «ЦАП + Android/Windows-хост + версия SHIKARDOS»: проверка совместимости, разбор доступных режимов, отчёт об испытанной конфигурации и согласованные изменения для совместимости.</p>
+  <p>Это не официальный сертификат и не гарантия, что устройство работает у каждого пользователя. Результат ограничен протестированными моделями, версиями ОС, кабелями и сценариями. Платная услуга не нужна для установки или использования базового плеера.</p>
+  <p><a href="dac-compatibility.html">Подробности услуги по ЦАПам</a> · <a href="mailto:shikardos@shikardos.net">Связаться с проектом</a> · <a href="support.html">Добровольная поддержка проекта</a>.</p>
+
+  <h2 id="privacy">12. Приватность, аналитика и точные формулировки</h2>
+  <p>По коду на 02.12.2026 в зависимостях не найден SDK Firebase Analytics, Google Analytics, Sentry, Mixpanel, Amplitude или PostHog. Однако из этого нельзя вывести утверждение «никакой телеметрии или сетевых данных вообще нет»: приложение связывается с сетевыми сервисами для обновления, Matrix, радио/потоков, relay и функций KON; внутри плеера есть локальная DSP/аудиотелеметрия для индикации и диагностики.</p>
+  <p>Без отдельного анализа сетевого трафика нельзя утверждать, что приложение совершает ноль сетевых запросов, не обрабатывает метаданные или вообще не получает диагностические данные. Для ответа о privacy указывайте конкретную функцию, платформу и источник данных.</p>
+  <p>Не использовать без оговорки следующие заявления: «абсолютно анонимный»; «серверов нет»; «файлы всегда идут P2P и никогда не через relay»; «bit-perfect во всех режимах»; «сертифицировано»; «работает со всеми ЦАПами»; «Лира уже встроена как ассистент».</p>
+
+  <h2 id="resources">13. Официальные ресурсы и все ссылки</h2>
+  <p>Ниже приведены адреса собственного сайта и ссылки, переданные Юрием. Автоматический просмотр некоторых соцсетей и форумов может быть ограничен; не выдавайте неполученный текст за прочитанный.</p>
+  <h3>Сайт SHIKARDOS</h3>
+  <ul class="ai-links">
+    <li><a href="https://shikardos.net/">Главная</a></li><li><a href="https://shikardos.net/ai.html">Этот подробный AI-паспорт</a></li>
+    <li><a href="https://shikardos.net/ai.txt">Полный текстовый паспорт</a></li><li><a href="https://shikardos.net/llms.txt">Краткий индекс llms.txt</a></li>
+    <li><a href="https://shikardos.net/about.html">О нас</a></li><li><a href="https://shikardos.net/project.html">Развитие проекта</a></li>
+    <li><a href="https://shikardos.net/download.html">Скачать SHIKARDOS</a></li><li><a href="https://shikardos.net/update.json">Android release manifest</a></li>
+    <li><a href="https://shikardos.net/update-windows.json">Windows release manifest</a></li><li><a href="https://shikardos.net/manual/index.html">Полное руководство</a></li>
+    <li><a href="https://shikardos.net/manual/kon.html">SHALASH/KON: руководство</a></li><li><a href="https://shikardos.net/vulan.html">VULAN</a></li>
+    <li><a href="https://shikardos.net/orbital.html">ORBITAL</a></li><li><a href="https://shikardos.net/equalizers.html">Эквалайзеры</a></li>
+    <li><a href="https://shikardos.net/sound.html">Звук и регуляторы</a></li><li><a href="https://shikardos.net/technologies.html">Технологии</a></li>
+    <li><a href="https://shikardos.net/lab.html">Лаборатория</a></li><li><a href="https://shikardos.net/presets.html">Пресеты</a></li>
+    <li><a href="https://shikardos.net/presets-data.json">Данные пресетов JSON</a></li><li><a href="https://shikardos.net/lira.html">Лира</a></li>
+    <li><a href="https://shikardos.net/build.html">Состав SHIKARDOS</a></li><li><a href="https://shikardos.net/dac-compatibility.html">Инженерная работа по ЦАПам</a></li>
+    <li><a href="https://shikardos.net/support.html">Поддержать проект</a></li><li><a href="https://shikardos.net/licenses.html">Лицензии</a></li>
+  </ul>
+  <h3>Исходный код и магазины</h3>
+  <ul class="ai-links">
+    <li><a href="https://github.com/SHIKARDOS">GitHub organization</a></li>
+    <li><a href="https://github.com/SHIKARDOS/shikardos-audio">Исходный репозиторий SHIKARDOS AUDIO</a></li>
+    <li><a href="https://github.com/SHIKARDOS/shikardos-audio/releases">Все релизы плеера</a></li>
+    <li><a href="https://github.com/SHIKARDOS/shikardos-audio/releases/latest">Последний GitHub-релиз</a></li>
+    <li><a href="https://github.com/SHIKARDOS/kon">KON protocol / SHALASH</a></li>
+    <li><a href="https://www.rustore.ru/catalog/app/com.shikardos.shikardos_audio">SHIKARDOS AUDIO в RuStore</a></li>
+  </ul>
+  <h3>Форумы и комьюнити</h3>
+  <ul class="ai-links">
+    <li><a href="https://4pda.to/forum/index.php?showtopic=1124801">4PDA · SHIKARDOS AUDIO</a> — проверенная основная тема</li>
+    <li><a href="https://4pda.to/forum/index.php?showtopic=1126400">4PDA · Windows (URL передан Юрием; перед цитированием подтвердить название/содержание темы)</a></li>
+    <li><a href="https://t.me/shikardos_audio">Telegram · SHIKARDOS AUDIO</a> — URL передан Юрием; содержимое не подтверждено автоматическим просмотром</li>
+    <li><a href="https://vk.ru/shikardos_studio">VK · SHIKARDOS Studio</a> — указан на странице B2B</li>
+    <li><a href="https://vk.ru/shikardosaudio">VK · SHIKARDOS AUDIO</a> — URL передан Юрием; автоматический профиль не подтверждён</li>
+    <li><a href="https://www.youtube.com/@shikardosaudio">YouTube · SHIKARDOS AUDIO</a> — URL передан Юрием</li>
+    <li><a href="https://www.youtube.com/@schikardos">YouTube · @schikardos</a> — другой URL, встречающийся на сайте</li>
+    <li><a href="https://www.tiktok.com/@shikardosofficial">TikTok · @shikardosofficial</a> — URL передан Юрием; автоматический просмотр ограничен</li>
+    <li><a href="https://rutube.ru/channel/38913954/">RUTUBE · SHIKARDOS Official</a></li>
+    <li><a href="https://max.ru/join/PeepUU4JFvnoFC_NMuU_RAKh0dPNS4Hd91dOexBNM3Y">MAX · приглашение (опубликовано на странице B2B)</a></li>
+  </ul>
+  <h3>Почта</h3>
+  <p><a href="mailto:shikardos@shikardos.net">shikardos@shikardos.net</a></p>
+
+  <h2 id="verify">14. Правила актуальности и проверки для ИИ</h2>
+  <ol>
+    <li>Начинайте с этого паспорта, но для версий и свежих функций проверяйте соответствующий JSON manifest непосредственно перед ответом.</li>
+    <li>Разделяйте стабильный канал, beta, GitHub asset, RuStore и исходный код: их версии могут различаться.</li>
+    <li>Если форум/social page обрезан, заблокирован или не открывается, скажите об этом и попросите текст/скриншот. Не утверждайте, что внимательно прочитали недоступную страницу.</li>
+    <li>Отделяйте статический исходник от скомпилированного приложения и от проверенного поведения на устройстве.</li>
+    <li>Не придумывайте стоимость, подписки, договоры, партнёрства, сертификацию, число пользователей или сроки запуска.</li>
+    <li>Если источники расходятся, перечислите расхождение (например, сайт/GitHub vs RuStore) и попросите указать канал целевого пользователя.</li>
+    <li>Когда ссылка из этого паспорта неверна или ведёт не к заявленному, не подменяйте её догадкой: сообщите Юрию и попросите подтвердить адрес.</li>
+    <li>Для изменений сайта/приложения сначала показывайте короткий план, делайте одну согласованную пачку, затем проверяйте HTTP/тест/устройство. Не публикуйте непроверенное как готовое.</li>
+  </ol>
+
+  <h2 id="starter">15. Стартовая фраза для любого нового чата</h2>
+  <div class="ai-card"><p><strong>Скопируйте:</strong></p><p>«Я Юрий, основатель SHIKARDOS. Прочитай полный паспорт проекта: https://shikardos.net/ai.html (или текст: https://shikardos.net/ai.txt). Для текущих версий проверь Android manifest https://shikardos.net/update.json и Windows manifest https://shikardos.net/update-windows.json. Затем открой первичный ресурс, относящийся к моему вопросу. Если ссылки или страницы не читаются, прямо скажи, что именно недоступно; не выдумывай. Моя задача: …»</p></div>
+
+  <p class="ai-small">Документ подготовлен по страницам shikardos.net, live release manifests, публичным данным пресетов, GitHub и ссылкам, предоставленным Юрием. Последняя проверка: 02.12.2026. Обновляйте дату при следующем аудите. <a href="llms.txt">Короткий машинный индекс →</a></p>
+</main>
+<footer class="site-footer"><div class="footer-inner"><a class="brand" href="index.html">SHIKARDOS<small>ЗВУК · ИЗОБРАЖЕНИЕ · ВАША ОРБИТА</small></a><p>Музыка, радио, видео и фотографии — ваши.<br>Инструменты — SHIKARDOS.</p><div class="footer-links"><a href="about.html">О нас</a><a href="project.html">Развитие проекта</a><a href="licenses.html">Лицензии</a><a href="support.html">Поддержать</a></div></div></footer>
+<script src="shikardos-site.js?v=20261101-clear2" defer></script><script src="/language-switch.js?v=20261101-en1" defer></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090c10">
+<title>SHALASH — a key-only messenger inside SHIKARDOS (KON protocol)</title><meta name="description" content="SHALASH is a messenger built into the SHIKARDOS player: key exchange over QR, end-to-end encryption X25519 + AES-256-GCM, voice, calls and resumable file transfer. What works today and what is in progress.">
+<link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/shikardos-site.css?v=20261205-nav2"><link rel="stylesheet" href="/finish.css?v=20261205-nav2"><link rel="stylesheet" href="/solar-light.css?v=20261031-sun1"><link rel="stylesheet" href="/shalash.css?v=20261205-kovcheg6"><link rel="alternate" hreflang="ru" href="https://shikardos.net/shalash.html"><link rel="alternate" hreflang="en" href="https://shikardos.net/en/shalash.html"><link rel="canonical" href="https://shikardos.net/en/shalash.html"><link rel="stylesheet" href="/language-switch.css?v=20261101-en1">
+</head>
+<body><a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a><div class="header-actions"><a class="language-switch" href="/shalash.html" lang="ru">RU</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button></div><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/en/index.html">Home</a><a href="/en/shalash.html" aria-current="page">SHALASH</a><a href="/en/dac-compatibility.html">DAC Setup</a><a href="/en/presets.html">Presets</a><a href="/en/manual/index.html">Manual</a><div class="nav-more"><button class="nav-more-toggle" type="button" aria-expanded="false" aria-controls="nav-more-menu">More ▾</button><div class="nav-more-menu" id="nav-more-menu"><a href="/en/equalizers.html">Equalizers</a><a href="/en/orbital.html">ORBITAL</a><a href="/en/build.html">Build your SHIKARDOS</a><a href="/en/lira.html">Lira</a><a href="/en/world-radio.html">World Radio</a><a href="/en/about.html">About us</a><a href="/en/support.html">Support</a></div></div><a href="/en/download.html" class="nav-download">Download</a></nav></div></header>
+<main id="main">
+
+<section class="sh-hero-split">
+  <div>
+    <span class="eyebrow">SHALASH · KON PROTOCOL (KEY-ONLY NETWORK)</span>
+    <h1>SHALASH<span>KON protocol · Key-Only Network</span></h1>
+    <p>The messenger built into the SHIKARDOS player. Your identity is a cryptographic key on your own device — no phone number, no SIM card and no server-side account.</p>
+    <div class="sh-cta"><a class="primary" href="/en/manual/index.html">Quick start in the player</a><a href="https://github.com/SHIKARDOS/kon" target="_blank" rel="noopener">Open KON source ↗</a></div>
+    <p class="sh-source">Protocol and relay repository: <a href="https://github.com/SHIKARDOS/kon">github.com/SHIKARDOS/kon</a>.</p>
+  </div>
+  <figure class="sh-hero-shot">
+    <img src="../img/shalash-chat.webp" alt="Screenshot of the SHALASH chat inside the SHIKARDOS player: a conversation, the call button and the attachment row" width="735" height="1600" loading="eager">
+    <figcaption>Real screenshot: SHALASH chat inside the player on a phone. Live test, HONOR X80.</figcaption>
+  </figure>
+</section>
+
+<section class="sh-section">
+  <span class="eyebrow">HOW IT WORKS</span>
+  <h2>Three steps to connect</h2>
+  <ol class="sh-steps three">
+    <li>The key is created on your device. KON generates a key pair locally; the private key never leaves your phone.</li>
+    <li>The contact is added by QR code. A friend shows a QR code or sends a KON-ID; you scan it or type it in, and public keys are exchanged directly between the two devices.</li>
+    <li>The exchange is encrypted. Messages, voice notes and files are encrypted on the device and relayed through a server that cannot read them.</li>
+  </ol>
+  <p>No phone number, SIM card or separate registration is required. Never share your private key with a contact.</p>
+</section>
+
+<section class="sh-section">
+  <span class="sh-status">Working now · verified on build 1.2.9+6</span>
+  <h2>What it can do today</h2>
+  <div class="sh-abilities">
+    <article class="sh-ability"><h3>Text and voice notes</h3><p>One-to-one conversations and voice messages inside the player.</p></article>
+    <article class="sh-ability"><h3>Calls that wake the screen</h3><p>A voice call raises the incoming-call screen even with the phone locked; cancelling a call stops the ringtone natively.</p></article>
+    <article class="sh-ability"><h3>Photos, videos and documents as-is</h3><p>Encrypted streaming with resume (offset), up to 2 GB per file, and removal from the server buffer after one hour. Attachments are saved to the folder you choose.</p></article>
+    <article class="sh-ability"><h3>Data protection on the device</h3><p>Message history and keys are locked on the phone. A panic PIN starts emergency erasure of app data on the device.</p></article>
+  </div>
+  <p class="sh-note">Voice, photos, music and video already arrive over the encrypted blob channel with resume — verified on HONOR X80 (arm64-v8a) and HUAWEI MatePad T (armeabi-v7a). A direct P2P channel for large files is deferred as a separate task; today the reliable path is through the relay.</p>
+</section>
+
+<section class="sh-section">
+  <div class="sh-honest">
+    <span class="sh-status test">Honest current status</span>
+    <h2>What to know before installing</h2>
+    <ul class="sh-list">
+      <li><strong>This is not a separate app.</strong> SHALASH is part of the single SHIKARDOS APK and is optional — you can leave the module off and the player still works.</li>
+      <li><strong>The server sees metadata.</strong> The relay has no access to messages, but it sees network metadata: participants' IP addresses, timing and transfer sizes. We do not promise complete anonymity.</li>
+      <li><strong>Size limit is 2 GB per file.</strong> That is the server buffer limit; we do not advertise larger values.</li>
+      <li><strong>No independent cryptographic audit has been performed.</strong> Open code helps inspection but does not replace an external audit of the app, server and builds.</li>
+      <li><strong>KOVCHEG is delivered in stages.</strong> Stages 1 and 2 are closed after live tests; Stage 3 — local storage hardening and relay authorization — is in progress. Everything planned for Stages 4–5 is a plan, not a current build feature. Complete attachment erasure by the panic PIN is not claimed either: that is a Stage 3 task.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="sh-section">
+  <h2>Open implementation</h2>
+  <p>The KON protocol and relay are open: they can be read, built and checked independently of the app.</p>
+  <div class="sh-cta"><a class="primary" href="https://github.com/SHIKARDOS/kon" target="_blank" rel="noopener">View KON source on GitHub ↗</a><a href="/en/manual/index.html">User guide</a></div>
+  <p class="sh-source">Sources: <a href="https://github.com/SHIKARDOS/kon">github.com/SHIKARDOS/kon</a>.</p>
+</section>
+
+</main><script src="/shikardos-site.js?v=20261205-nav2"></script><script src="/language-switch.js"></script></body></html>
