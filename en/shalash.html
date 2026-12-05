@@ -6,7 +6,7 @@
 <link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/shikardos-site.css?v=20261205-nav2"><link rel="stylesheet" href="/finish.css?v=20261205-nav2"><link rel="stylesheet" href="/solar-light.css?v=20261031-sun1"><link rel="stylesheet" href="/shalash.css?v=20261205-kovcheg6"><link rel="alternate" hreflang="ru" href="https://shikardos.net/shalash.html"><link rel="alternate" hreflang="en" href="https://shikardos.net/en/shalash.html"><link rel="canonical" href="https://shikardos.net/en/shalash.html"><link rel="stylesheet" href="/language-switch.css?v=20261101-en1">
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a><div class="header-actions"><a class="language-switch" href="/shalash.html" lang="ru">RU</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button></div><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/en/index.html">Home</a><a href="/en/shalash.html" aria-current="page">SHALASH</a><a href="/en/dac-compatibility.html">DAC Setup</a><a href="/en/presets.html">Presets</a><a href="/en/manual/index.html">Manual</a><div class="nav-more"><button class="nav-more-toggle" type="button" aria-expanded="false" aria-controls="nav-more-menu">More ▾</button><div class="nav-more-menu" id="nav-more-menu"><a href="/en/equalizers.html">Equalizers</a><a href="/en/orbital.html">ORBITAL</a><a href="/en/build.html">Build your SHIKARDOS</a><a href="/en/lira.html">Lira</a><a href="/en/world-radio.html">World Radio</a><a href="/en/about.html">About us</a><a href="/en/support.html">Support</a></div></div><a href="/en/download.html" class="nav-download">Download</a></nav></div></header>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a><div class="header-actions"><a class="language-switch" href="/shalash.html" lang="ru">RU</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button></div><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/en/index.html">Home</a><a href="/en/shalash.html" aria-current="page">SHALASH</a><a href="/dac-compatibility.html">DAC Setup</a><a href="/en/presets.html">Presets</a><a href="/en/manual/index.html">Manual</a><div class="nav-more"><button class="nav-more-toggle" type="button" aria-expanded="false" aria-controls="nav-more-menu">More ▾</button><div class="nav-more-menu" id="nav-more-menu"><a href="/en/equalizers.html">Equalizers</a><a href="/en/orbital.html">ORBITAL</a><a href="/en/build.html">Build your SHIKARDOS</a><a href="/en/lira.html">Lira</a><a href="/en/world-radio.html">World Radio</a><a href="/en/about.html">About us</a><a href="/en/support.html">Support</a></div></div><a href="/en/download.html" class="nav-download">Download</a></nav></div></header>
 <main id="main">
 
 <section class="sh-hero-split">
@@ -35,15 +35,15 @@
 </section>
 
 <section class="sh-section">
-  <span class="sh-status">Working now · verified on build 1.2.9+6</span>
-  <h2>What it can do today</h2>
+  <span class="sh-status">Current status · features described within verified evidence</span>
+  <h2>What it can do</h2>
   <div class="sh-abilities">
-    <article class="sh-ability"><h3>Text and voice notes</h3><p>One-to-one conversations and voice messages inside the player.</p></article>
-    <article class="sh-ability"><h3>Calls that wake the screen</h3><p>A voice call raises the incoming-call screen even with the phone locked; cancelling a call stops the ringtone natively.</p></article>
-    <article class="sh-ability"><h3>Photos, videos and documents as-is</h3><p>Encrypted streaming with resume (offset), up to 2 GB per file, and removal from the server buffer after one hour. Attachments are saved to the folder you choose.</p></article>
-    <article class="sh-ability"><h3>Data protection on the device</h3><p>Message history and keys are locked on the phone. A panic PIN starts emergency erasure of app data on the device.</p></article>
+    <article class="sh-ability"><h3>Text messages</h3><p>One-to-one conversations inside the SHIKARDOS player, using the KON protocol.</p></article>
+    <article class="sh-ability"><h3>Voice and media</h3><p>Voice notes, photos, music and video are transferred through an encrypted server-side Blob channel with resume.</p></article>
+    <article class="sh-ability"><h3>Files and retention</h3><p>File transfer is limited to 2 GB; the temporary server buffer is removed after 1 hour.</p></article>
+    <article class="sh-ability"><h3>Calls and panic PIN</h3><p>Calls support waking the screen for an incoming call. A panic PIN starts emergency erasure of app data; complete erasure of all attachments is not claimed.</p></article>
   </div>
-  <p class="sh-note">Voice, photos, music and video already arrive over the encrypted blob channel with resume — verified on HONOR X80 (arm64-v8a) and HUAWEI MatePad T (armeabi-v7a). A direct P2P channel for large files is deferred as a separate task; today the reliable path is through the relay.</p>
+  <p class="sh-note">Text messages use the KON relay; attachments use the encrypted Blob channel. Direct P2P is not presented as an available feature. This describes the project's current state, not a release date or a promise that a release is available.</p>
 </section>
 
 <section class="sh-section">
@@ -55,7 +55,7 @@
       <li><strong>The server sees metadata.</strong> The relay has no access to messages, but it sees network metadata: participants' IP addresses, timing and transfer sizes. We do not promise complete anonymity.</li>
       <li><strong>Size limit is 2 GB per file.</strong> That is the server buffer limit; we do not advertise larger values.</li>
       <li><strong>No independent cryptographic audit has been performed.</strong> Open code helps inspection but does not replace an external audit of the app, server and builds.</li>
-      <li><strong>KOVCHEG is delivered in stages.</strong> Stages 1 and 2 are closed after live tests; Stage 3 — local storage hardening and relay authorization — is in progress. Everything planned for Stages 4–5 is a plan, not a current build feature. Complete attachment erasure by the panic PIN is not claimed either: that is a Stage 3 task.</li>
+      <li><strong>Security work is ongoing.</strong> KOVCHEG Stage 3 and the remaining checks before release 1.2.9 are in progress. This does not mean release 1.2.9 has shipped. Complete erasure of all attachments by the panic PIN is not claimed.</li>
     </ul>
   </div>
 </section>
