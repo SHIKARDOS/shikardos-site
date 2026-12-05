@@ -26,26 +26,3 @@
   }else if(section[page])current=current.slice(0,current.lastIndexOf('/')+1)+section[page];
   document.querySelectorAll('.site-nav a').forEach(a=>{if(new URL(a.href).pathname===current)a.setAttribute('aria-current','page');});
 })();
-
-// Счётчики «Уникальных посетителей» и «Скачиваний плеера» — те же, что в прежнем site.js: числа хранит
-// api/site-numbers.php (он же засчитывает посещение), скачивания засчитывает download.php (слово Юрия 30.10.2026).
-(() => {
-  const src=(document.currentScript&&document.currentScript.src)||location.origin+'/';
-  // Там, где ещё подключён прежний site.js, счётчик показывает он сам.
-  if([...document.scripts].some(s=>/(^|\/)site\.js(\?|$)/.test(s.getAttribute('src')||'')))return;
-  const footer=document.querySelector('.site-footer .footer-inner')||document.querySelector('.site-footer')||document.querySelector('footer');
-  if(!footer||document.querySelector('.site-stats'))return;
-  const en=(document.documentElement.lang||'ru').startsWith('en');
-  const fmt=x=>Number.isFinite(Number(x))?Number(x).toLocaleString(en?'en-US':'ru-RU'):'—';
-  const box=document.createElement('div');
-  box.className='site-stats';
-  box.setAttribute('aria-label',en?'Site statistics':'Статистика сайта');
-  box.style.cssText='display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;margin-top:1rem;font-size:.8rem;opacity:.72;letter-spacing:.02em';
-  box.innerHTML='<span class="site-stat">'+(en?'Unique visitors':'Уникальных посетителей')+' <strong data-stat-visitors>—</strong></span>'+
-    '<span class="site-stat">'+(en?'Player downloads':'Скачиваний плеера')+' <strong data-stat-downloads>—</strong></span>';
-  footer.appendChild(box);
-  fetch(new URL('api/site-numbers.php',src),{cache:'no-store',credentials:'same-origin'})
-    .then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json();})
-    .then(n=>{box.querySelector('[data-stat-visitors]').textContent=fmt(n.uniqueVisitors);box.querySelector('[data-stat-downloads]').textContent=fmt(n.downloads);})
-    .catch(()=>{box.hidden=true;});
-})();

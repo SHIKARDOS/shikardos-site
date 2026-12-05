@@ -6,7 +6,7 @@
 <link rel="icon" href="/assets/mark.svg"><link rel="stylesheet" href="/shikardos-site.css?v=20261205-nav2"><link rel="stylesheet" href="/finish.css?v=20261205-nav2"><link rel="stylesheet" href="/solar-light.css?v=20261031-sun1"><link rel="stylesheet" href="/shalash.css?v=20261205-kovcheg6"><link rel="alternate" hreflang="ru" href="https://shikardos.net/shalash.html"><link rel="alternate" hreflang="en" href="https://shikardos.net/en/shalash.html"><link rel="canonical" href="https://shikardos.net/en/shalash.html"><link rel="stylesheet" href="/language-switch.css?v=20261101-en1">
 </head>
 <body><a class="skip-link" href="#main">Skip to content</a>
-<header class="site-header"><div class="header-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a><div class="header-actions"><a class="language-switch" href="/shalash.html" lang="ru">RU</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button></div><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/en/index.html">Home</a><a href="/en/shalash.html" aria-current="page">SHALASH</a><a href="/dac-compatibility.html">DAC Setup</a><a href="/en/presets.html">Presets</a><a href="/en/manual/index.html">Manual</a><div class="nav-more"><button class="nav-more-toggle" type="button" aria-expanded="false" aria-controls="nav-more-menu">More ▾</button><div class="nav-more-menu" id="nav-more-menu"><a href="/en/equalizers.html">Equalizers</a><a href="/en/orbital.html">ORBITAL</a><a href="/en/build.html">Build your SHIKARDOS</a><a href="/en/lira.html">Lira</a><a href="/en/world-radio.html">World Radio</a><a href="/en/about.html">About us</a><a href="/en/support.html">Support</a></div></div><a href="/en/download.html" class="nav-download">Download</a></nav></div></header>
+<header class="site-header"><div class="header-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>SOUND · PICTURE · YOUR ORBIT</small></a><div class="header-actions"><a class="language-switch" href="/shalash.html" lang="ru">RU</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ Menu</button></div><nav class="site-nav" id="site-nav" aria-label="Main navigation"><a href="/en/index.html">Home</a><a href="/en/shalash.html">SHALASH</a><a href="/dac-compatibility.html">DAC Setup</a><a href="/en/presets.html">Presets</a><a href="/en/manual/index.html">Manual</a><div class="nav-more"><button class="nav-more-toggle" type="button" aria-expanded="false" aria-controls="nav-more-menu">More ▾</button><div class="nav-more-menu" id="nav-more-menu"><a href="/en/equalizers.html">Equalizers</a><a href="/en/orbital.html">ORBITAL</a><a href="/en/build.html">Build your SHIKARDOS</a><a href="/en/lira.html">Lira</a><a href="/en/world-radio.html">World Radio</a><a href="/en/about.html">About us</a><a href="/en/support.html">Support</a></div></div><a href="/en/download.html" class="nav-download">Download</a></nav></div><div class="solar-strip" aria-label="Solar lighting"><div class="solar-strip-inner"><div class="solar-summary"><i class="solar-mark" aria-hidden="true"></i><span data-solar-caption>Sunlight · Arkhipo-Osipovka</span></div><span data-solar-events></span><button type="button" data-solar-now hidden>Now</button><button type="button" data-solar-open aria-haspopup="dialog">Sunlight</button><div class="site-languages" aria-label="Language"><a href="/shalash.html" hreflang="ru" lang="ru" data-language="ru" aria-label="Русский">RU</a><a href="/en/shalash.html" hreflang="en" lang="en" data-language="en" aria-label="English" aria-current="true">EN</a></div></div></div></header>
 <main id="main">
 
 <section class="sh-hero-split">
@@ -18,8 +18,98 @@
     <p class="sh-source">Protocol and relay repository: <a href="https://github.com/SHIKARDOS/kon">github.com/SHIKARDOS/kon</a>.</p>
   </div>
   <figure class="sh-hero-shot">
-    <img src="../img/shalash-chat.webp" alt="Screenshot of the SHALASH chat inside the SHIKARDOS player: a conversation, the call button and the attachment row" width="735" height="1600" loading="eager">
-    <figcaption>Real screenshot: SHALASH chat inside the player on a phone. Live test, HONOR X80.</figcaption>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" width="720" height="900" role="img" aria-labelledby="kon-title kon-desc">
+    <title id="kon-title">Схема протокола KON · SHALASH</title>
+    <desc id="kon-desc">The key is created on your device, контакт обменивается по QR-коду, сообщения идут зашифрованными через слепой релей.</desc>
+    <defs>
+    <linearGradient id="konGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d9a8"/><stop offset="1" stop-color="#c9a76a"/></linearGradient>
+    <linearGradient id="konPanel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#12181e"/><stop offset="1" stop-color="#0b1015"/></linearGradient>
+    <filter id="konGlow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    </defs>
+    <rect x="10" y="10" width="700" height="880" rx="26" fill="url(#konPanel)" stroke="#1c2b39" stroke-width="1.5"/>
+    <text x="360" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="4" fill="#f0d9a8">KON · KEY-ONLY NETWORK</text>
+    <text x="360" y="100" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" letter-spacing="6" fill="#8aa0b3">SHALASH · ЗАЩИЩЁННЫЙ МЕССЕНДЖЕР</text>
+    <line x1="60" y1="128" x2="660" y2="128" stroke="#1c2b39" stroke-width="1"/>
+    
+    <g font-family="Segoe UI, Arial, sans-serif">
+    <!-- step 1 -->
+    <circle cx="60" cy="176" r="18" fill="none" stroke="url(#konGold)" stroke-width="1.5"/>
+    <text x="60" y="182" text-anchor="middle" font-size="16" font-weight="700" fill="#f0d9a8">1</text>
+    <g transform="translate(96,128)">
+    <rect x="0" y="0" width="576" height="104" rx="14" fill="#0f161c" stroke="#1c2b39"/>
+    <rect x="18" y="16" width="46" height="70" rx="9" fill="#142e46" stroke="#4482b0" stroke-width="1"/>
+    <circle cx="41" cy="38" r="4" fill="#4482b0"/>
+    <text x="84" y="38" font-size="18" font-weight="700" fill="#e8eef1">The key is created on your device</text>
+    <text x="84" y="62" font-size="13.5" fill="#9fb2c2">KON generates a key pair locally — the private key</text>
+    <text x="84" y="82" font-size="13.5" fill="#9fb2c2">never leaves your phone.</text>
+    </g>
+    
+    <!-- arrow -->
+    <line x1="360" y1="232" x2="360" y2="272" stroke="#4482b0" stroke-width="2"/>
+    <polygon points="354,270 360,282 366,270" fill="#4482b0"/>
+    
+    <!-- step 2 -->
+    <circle cx="60" cy="306" r="18" fill="none" stroke="url(#konGold)" stroke-width="1.5"/>
+    <text x="60" y="312" text-anchor="middle" font-size="16" font-weight="700" fill="#f0d9a8">2</text>
+    <g transform="translate(96,258)">
+    <rect x="0" y="0" width="576" height="104" rx="14" fill="#0f161c" stroke="#1c2b39"/>
+    <g transform="translate(18,16)">
+    <rect x="0" y="0" width="46" height="70" rx="9" fill="#142e46" stroke="#4482b0" stroke-width="1"/>
+    <g fill="#4482b0"><rect x="8" y="8" width="12" height="12"/><rect x="26" y="8" width="12" height="12"/><rect x="8" y="26" width="12" height="12"/><rect x="26" y="26" width="12" height="12"/></g>
+    </g>
+    <text x="84" y="38" font-size="18" font-weight="700" fill="#e8eef1">Contact by QR code</text>
+    <text x="84" y="62" font-size="13.5" fill="#9fb2c2">Scan a friend's QR code or type in a KON-ID —</text>
+    <text x="84" y="82" font-size="13.5" fill="#9fb2c2">public keys are exchanged directly.</text>
+    </g>
+    
+    <!-- arrow -->
+    <line x1="360" y1="362" x2="360" y2="402" stroke="#4482b0" stroke-width="2"/>
+    <polygon points="354,400 360,412 366,400" fill="#4482b0"/>
+    
+    <!-- step 3 -->
+    <circle cx="60" cy="436" r="18" fill="none" stroke="url(#konGold)" stroke-width="1.5"/>
+    <text x="60" y="442" text-anchor="middle" font-size="16" font-weight="700" fill="#f0d9a8">3</text>
+    <g transform="translate(96,388)">
+    <rect x="0" y="0" width="576" height="104" rx="14" fill="#0f161c" stroke="#1c2b39"/>
+    <g transform="translate(18,16)">
+    <rect x="6" y="18" width="34" height="26" rx="4" fill="#142e46" stroke="#4482b0" stroke-width="1"/>
+    <path d="M23 12 v14 m-8 0 a8 8 0 0 1 16 0" fill="none" stroke="#4482b0" stroke-width="2"/>
+    </g>
+    <text x="84" y="38" font-size="18" font-weight="700" fill="#e8eef1">Encrypted exchange</text>
+    <text x="84" y="62" font-size="13.5" fill="#9fb2c2">X25519 + AES-256-GCM. Messages and files are encrypted</text>
+    <text x="84" y="82" font-size="13.5" fill="#9fb2c2">on the device and travel through a blind relay.</text>
+    </g>
+    
+    <!-- relay -->
+    <g transform="translate(360,560)">
+    <line x1="0" y1="-40" x2="0" y2="0" stroke="#4482b0" stroke-width="2"/>
+    <ellipse cx="0" cy="30" rx="170" ry="52" fill="#10161b" stroke="#1c2b39" filter="url(#konGlow)"/>
+    <text x="0" y="24" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2" fill="#f0d9a8">BLIND KON RELAY</text>
+    <text x="0" y="46" text-anchor="middle" font-size="12" fill="#9fb2c2">cannot read messages · sees only metadata</text>
+    </g>
+    
+    <!-- two devices -->
+    <g transform="translate(120,688)">
+    <rect x="0" y="0" width="80" height="150" rx="12" fill="#142e46" stroke="#4482b0" stroke-width="1.5"/>
+    <circle cx="40" cy="132" r="8" fill="none" stroke="#4482b0" stroke-width="1.5"/>
+    <text x="40" y="176" text-anchor="middle" font-size="13" fill="#e8eef1">Your device</text>
+    </g>
+    <g transform="translate(520,688)">
+    <rect x="0" y="0" width="80" height="150" rx="12" fill="#142e46" stroke="#4482b0" stroke-width="1.5"/>
+    <circle cx="40" cy="132" r="8" fill="none" stroke="#4482b0" stroke-width="1.5"/>
+    <text x="40" y="176" text-anchor="middle" font-size="13" fill="#e8eef1">Contact</text>
+    </g>
+    <g stroke="#4482b0" stroke-width="2" fill="none">
+    <path d="M200 763 C 280 763, 280 763, 360 763"/>
+    <path d="M360 763 C 440 763, 440 763, 520 763"/>
+    </g>
+    <g transform="translate(300,736)" fill="#4482b0"><path d="M0 0 l18 10 -18 10 z"/></g>
+    <g transform="translate(420,736)" fill="#4482b0"><path d="M0 0 l18 10 -18 10 z"/></g>
+    
+    <text x="360" y="848" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#6f8696">No phone number, SIM card or server registration required</text>
+    </g>
+    </svg>
+    <figcaption>KON protocol scheme: a key on the device, exchange by QR code, encrypted delivery through a blind relay.</figcaption>
   </figure>
 </section>
 
@@ -55,7 +145,7 @@
       <li><strong>The server sees metadata.</strong> The relay has no access to messages, but it sees network metadata: participants' IP addresses, timing and transfer sizes. We do not promise complete anonymity.</li>
       <li><strong>Size limit is 2 GB per file.</strong> That is the server buffer limit; we do not advertise larger values.</li>
       <li><strong>No independent cryptographic audit has been performed.</strong> Open code helps inspection but does not replace an external audit of the app, server and builds.</li>
-      <li><strong>Security work is ongoing.</strong> KOVCHEG Stage 3 and the remaining checks before release 1.2.9 are in progress. This does not mean release 1.2.9 has shipped. Complete erasure of all attachments by the panic PIN is not claimed.</li>
+      <li><strong>Security work is ongoing.</strong> KOVCHEG Stage 3 and the remaining checks before the next release are in progress. This does not mean a new release has shipped. Complete erasure of all attachments by the panic PIN is not claimed.</li>
     </ul>
   </div>
 </section>
@@ -67,4 +157,4 @@
   <p class="sh-source">Sources: <a href="https://github.com/SHIKARDOS/kon">github.com/SHIKARDOS/kon</a>.</p>
 </section>
 
-</main><script src="/shikardos-site.js?v=20261205-nav2"></script><script src="/language-switch.js"></script></body></html>
+</main><footer class="site-footer"><div class="footer-inner"><a class="brand" href="/en/index.html">SHIKARDOS<small>YOUR MUSIC. YOUR INSTRUMENT.</small></a><p>Your music, radio, videos and photos.<br>Tools by SHIKARDOS.</p><div class="footer-links"><a href="/en/licenses.html">Licenses</a><a href="/en/licenses.html#lp-license-data">Website data</a><a href="/en/archive.html">Page archive</a><a href="/en/support.html">Support the project</a></div></div></footer><script src="/shikardos-site.js?v=20261205-nav2"></script><script src="/language-switch.js"></script></body></html>

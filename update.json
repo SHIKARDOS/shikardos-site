@@ -1,0 +1,13 @@
+{
+    "version": "1.2.8",
+    "build": 992,
+    "url": "https://shikardos.net/downloads/shikardos-audio-android-v1.2.8.apk",
+    "armUrl": "https://shikardos.net/downloads/shikardos-audio-android-v1.2.8-arm.apk",
+    "mirrorFolder": "https://cloud.mail.ru/public/PSx7/RVLT4a7AA",
+    "notes": "SHIKARDOS 1.2.8 (992). Прямая секретность работает: ключ переписки меняется на каждое сообщение и забывается — украденный сегодня ключ не открывает вчерашние письма. Проверено на двух устройствах: каждое сообщение 734 символа, свой ключ. Тревожный PIN уничтожает ключ истории. История хранится отдельным локальным ключом в Keystore. Плюс: «Скрывать IP в звонках», уведомления без отправителя, выровненные пакеты, слепой релей без журналов. Пакет и подпись те же.",
+    "notesEn": "SHIKARDOS 1.2.8 (992). Forward secrecy works: the conversation key changes with every message and is forgotten — a key stolen today does not open yesterday's messages. Verified on two devices: every message 734 characters, its own key. The duress PIN destroys the history key. History is stored with a separate local key in Keystore. Plus: \"Hide my IP\" for calls, notifications without the sender, padded packets, a blind relay with no access logs. Same package and signature.",
+    "sizeBytes": 85520532,
+    "sha256": "DD9AFE7ED3471BD2414D54DE0BA9737587846BBAED3021B7EFB5A0CBF00F12D6",
+    "armSizeBytes": 76247710,
+    "armSha256": "2D1F7F38060D2F4462001C663BBBEB1BB3023306FB498209CD9FC33D006BBCF0"
+}
